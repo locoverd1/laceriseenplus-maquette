@@ -252,6 +252,15 @@ footer .ft-q em{font-style:italic;color:var(--peach)}
 @media(max-width:560px){.hd-cta{font-size:17px}}
 .btn.orange{background:#e9822f;border-color:#e9822f;color:#fff}
 .btn.orange:hover{background:#d9721f;border-color:#d9721f}
+
+.chalet .ch-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:center;position:relative;z-index:1}
+.chalet .ch-grid .in{text-align:left;margin:0;max-width:none}
+.chalet .ch-grid .lead-c{margin:0}
+.chalet .ch-grid .tags{justify-content:flex-start}
+.chalet .ch-ph{position:relative;max-width:400px;width:100%;margin:0 auto}
+.chalet .ch-ph::before{content:"";position:absolute;inset:-18px 30px 30px -18px;background:var(--orange);opacity:.55;border-radius:36px;transform:rotate(var(--r))}
+.chalet .ch-ph img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:30px}
+@media(max-width:860px){.chalet .ch-grid{grid-template-columns:1fr;gap:48px}.chalet .ch-ph{max-width:320px}}
 </style>
 </head>
 <body>
@@ -354,7 +363,8 @@ footer .ft-q em{font-style:italic;color:var(--peach)}
   <span class="flake" style="left:12%;top:22%" aria-hidden="true">❄</span>
   <span class="flake" style="right:14%;top:30%" aria-hidden="true">❄</span>
   <span class="flake" style="left:20%;bottom:18%" aria-hidden="true">❄</span>
-  <div class="wrap">
+  <div class="wrap ch-grid">
+    <div class="ch-ph" style="--r:-3deg"><img src="chalet-riviere.jpg" alt="Une femme en bonnet rose regarde une rivière bordée de montagnes et de forêts d'automne"></div>
     <div class="in">
       <span class="date">19 au 21 mars 2027 · Estrie</span>
       <h2>Chalet d'hiver <em>entre filles</em></h2>
