@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Cerise · Maquette</title>
+<meta name="claude:search" content="Maquette de la page « La Cerise » : présentation de Marie, son histoire, ses petites manies, ses voyages et ses formations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#f7f4ef;--white:#fff;--ink:#26221f;--soft:#625b55;--line:#ebe5dc;
+--coral:#e8606c;--coralD:#c94452;--lilac:#efd3df;--peach:#f9d2a8;--orange:#ee9a45;--cream:#fff4d8;--logo:#e07a7a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Open Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:0 0 .45em}
+h2{font-size:clamp(34px,4.4vw,54px)}
+h3{font-size:24px}
+h1 em,h2 em{font-style:italic;font-weight:900;color:var(--coral)}
+p{margin:0 0 1em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.center{text-align:center}
+.center p{margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--coralD);margin-bottom:16px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.muted{color:var(--soft)}
+.note{font-size:13px;color:var(--soft);font-style:italic}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.arr::after{content:"→"}
+section{padding:84px 0;position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none;z-index:0}
+
+/* header */
+header{background:transparent;position:sticky;top:0;z-index:20;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(255,255,255,.94);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(38,34,31,.06)}
+main>section:first-child{margin-top:calc(-1 * var(--hh,78px));padding-top:calc(var(--hh,78px) + 56px)!important}
+.bar{display:flex;align-items:center;gap:24px;height:78px}
+.logo{display:block;flex:none;line-height:0}
+.logo img{height:62px;width:auto}
+.menu{display:flex;gap:2px;margin:0 auto;align-items:center}
+.menu a{font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.05em;text-decoration:none;padding:10px 12px;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;transition:background .2s}
+.menu a:hover{background:var(--bg)}
+.menu i{width:7px;height:7px;border-radius:50%;flex:none}
+.hdR{display:flex;align-items:center;gap:10px;flex:none}
+.ig{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;text-decoration:none;border:1px solid var(--line)}
+.ig svg{width:18px;height:18px}
+.menu.sub{display:none}
+@media(max-width:1180px){.ig{display:none}.bar{gap:12px}.menu a{padding:10px 9px;font-size:18px}}
+@media(max-width:900px){
+  .bar{height:66px}
+  .logo img{height:50px}
+  .menu.top{display:none}
+  .hdR{margin-left:auto}
+  .menu.sub{display:flex;justify-content:center;gap:0;margin:0;padding:0 12px;height:46px;border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .menu.sub::-webkit-scrollbar{display:none}
+  .menu.sub a{font-size:17px;padding:8px 10px;border-radius:0}
+}
+@media(max-width:560px){.menu.sub{justify-content:flex-start}.hdR .btn{padding:0 16px;min-height:44px;font-size:16px}}
+
+/* hero */
+.hero{padding:64px 0 84px;background:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(46px,6.4vw,82px);margin-bottom:22px}
+.hero h1 em{display:block}
+.hero .lead{font-size:19px;color:var(--soft);max-width:520px;margin-bottom:32px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:14px;color:var(--soft)}
+.trust b{color:var(--ink)}
+.trust .st{color:var(--orange);letter-spacing:2px;font-size:16px}
+.visual{position:relative;max-width:500px;justify-self:end;width:100%}
+.arch{aspect-ratio:4/5;border-radius:58% 42% 46% 54% / 44% 52% 48% 56%;overflow:hidden;background:var(--lilac)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;animation:zoom 16s ease-in-out infinite alternate}
+.arch{animation:morph 12s ease-in-out infinite}
+.mini{animation:float 6s ease-in-out infinite}
+.sticker{animation:float2 7s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:58% 42% 46% 54% / 44% 52% 48% 56%}33%{border-radius:46% 54% 58% 42% / 54% 44% 56% 46%}66%{border-radius:52% 48% 40% 60% / 46% 58% 42% 54%}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes float{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-12px)}}
+@keyframes float2{0%,100%{transform:rotate(6deg) translateY(0)}50%{transform:rotate(3deg) translateY(8px)}}
+.mini{position:absolute;width:36%;aspect-ratio:4/5;border-radius:999px;overflow:hidden;border:6px solid #fff;left:-12%;bottom:4%;transform:rotate(-7deg);box-shadow:0 14px 40px rgba(0,0,0,.12)}
+.mini img{width:100%;height:100%;object-fit:cover}
+.sticker{position:absolute;right:-6%;top:12%;background:var(--coral);color:#fff;border-radius:20px;padding:12px 18px;font:italic 900 20px/1.15 "Playfair Display",serif;transform:rotate(6deg);box-shadow:0 12px 30px rgba(232,96,108,.35)}
+.sticker small{display:block;font:400 15px "Bebas Neue",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-style:normal;opacity:.85}
+@media(max-width:900px){.hero{padding-top:40px}.hero .wrap{grid-template-columns:1fr;gap:56px}.visual{justify-self:center;max-width:400px}.mini{left:-6%}.sticker{right:-2%}}
+
+/* offres */
+.moment{padding:84px 0 56px}
+.moment h2{margin-bottom:10px}
+.swap{display:inline-block;background:var(--coral);color:#fff;border-radius:16px;padding:0 16px 6px;font-style:italic;font-weight:500;transform:rotate(-2deg);transition:opacity .25s}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:52px}
+.offer{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4;display:block;text-decoration:none;color:#fff}
+.offer img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.offer:hover img{transform:scale(1.04)}
+.offer::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(20,14,12,.7))}
+.offer .cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:1}
+.offer .cap b{display:block;font:800 28px/1.1 "Playfair Display",serif;margin-bottom:4px}
+.offer .cap span{font-size:15px;opacity:.92}
+.offer .pill{position:absolute;top:18px;left:18px;z-index:1;border-radius:999px;padding:7px 14px;font:400 16px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.col{background:#fff;border-radius:24px;padding:28px 28px 22px;display:flex;flex-direction:column}
+.col h3{font-size:22px;margin-bottom:10px}
+.col p,.col ul{color:var(--soft);font-size:15px}
+.col ul{margin:0 0 16px;padding-left:18px}
+.col li{margin:4px 0}
+.col .more{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:15px;text-decoration:none;border-top:1px solid var(--line);padding-top:14px}
+.col .more i{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coral);color:#fff}
+@media(max-width:900px){.offers,.cols{grid-template-columns:1fr}.offer{aspect-ratio:4/3}}
+
+/* manifeste */
+.mani{background:#fff;overflow:hidden}
+.mani .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:center;position:relative;z-index:1}
+.chips{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-left:12px}
+.chips span{font:italic 900 clamp(32px,4vw,48px)/1 "Playfair Display",serif;padding:12px 30px 16px;border-radius:24px;color:#fff}
+.chips span:nth-child(1){background:var(--coral);transform:rotate(-4deg)}
+.chips span:nth-child(2){background:var(--orange);transform:rotate(3deg);margin-left:48px}
+.chips span:nth-child(3){background:#d98fb0;transform:rotate(-3deg);margin-left:20px}
+.mani .big{font:400 clamp(18px,1.6vw,20px)/1.75 "Open Sans",sans-serif;color:var(--soft);max-width:560px}
+.mani .big strong{display:block;font:800 clamp(26px,2.8vw,34px)/1.2 "Playfair Display",serif;color:var(--ink);margin-bottom:14px;letter-spacing:-.01em}
+.mani .sign{font:italic 900 clamp(26px,3vw,36px)/1.1 "Playfair Display",serif;color:var(--coral);margin-top:8px}
+@media(max-width:860px){.mani .wrap{grid-template-columns:1fr;gap:40px}}
+
+/* quiz */
+.quiz{background:#fff}
+.qbox{background:var(--peach);border-radius:36px;padding:56px clamp(22px,5vw,64px);position:relative;overflow:hidden}
+.qbox h2{margin:0 0 6px;position:relative}
+.qbox .sub{position:relative;margin-bottom:30px;color:var(--soft)}
+.qbar{height:8px;background:rgba(255,255,255,.6);border-radius:9px;margin-bottom:26px;position:relative;overflow:hidden}
+.qbar i{position:absolute;inset:0 auto 0 0;background:var(--coral);border-radius:9px;transition:width .3s}
+.qq{font:700 clamp(20px,2.4vw,26px)/1.25 "Playfair Display",serif;margin-bottom:18px;position:relative}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
+.opts button{background:#fff;border:0;border-radius:22px;padding:22px 18px;min-height:120px;font:500 16px/1.35 "Open Sans",sans-serif;color:var(--ink);cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
+.opts button span{font-size:32px;line-height:1}
+.opts button:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+@media(max-width:760px){.opts{grid-template-columns:1fr}.opts button{min-height:0;flex-direction:row;align-items:center}}
+.res{background:#fff;border-radius:26px;padding:30px;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.res .em{font-size:60px;line-height:1}
+.res .tg{font:400 18px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--coralD)}
+.res .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:600px){.res{grid-template-columns:1fr}}
+
+/* chalet */
+.chalet{background:var(--cream);overflow:hidden;padding:96px 0}
+.chalet .in{position:relative;z-index:1;max-width:760px;margin:0 auto;text-align:center}
+.date{display:inline-block;background:var(--coral);color:#fff;border-radius:999px;padding:9px 18px 7px;font:400 18px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;margin-bottom:22px}
+.chalet h2{font-size:clamp(40px,5.6vw,66px)}
+.chalet .lead-c{font-size:18px;color:var(--soft);max-width:600px;margin:0 auto}
+.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:34px 0 38px}
+.tags span{color:#fff;border-radius:18px;padding:11px 20px;font:600 15px/1.2 "Open Sans",sans-serif;transform:rotate(var(--r));transition:transform .2s}
+.tags span:hover{transform:rotate(0) scale(1.05)}
+.tags b{font-weight:800;font-size:19px;margin-right:3px}
+.flake{position:absolute;font-size:28px;opacity:.5;z-index:0}
+
+/* avis */
+.avis{background:#fff}
+.avis .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.avis .head h2{margin:0}
+.score{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:10px 18px;font-size:14px;text-decoration:none}
+.score .st{color:var(--orange);letter-spacing:2px}
+.masonry{columns:3 300px;column-gap:20px}
+.rv{break-inside:avoid;background:var(--bg);border-radius:24px;padding:26px 26px 22px;margin:0 0 20px;border:0;box-shadow:none}
+.rv .st{color:var(--orange);letter-spacing:2px;font-size:15px}
+.rv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.6}
+.rv figcaption{font-size:13px;color:var(--soft);font-weight:500}
+.rv.ph blockquote{color:var(--soft);font-style:italic}
+
+/* marie */
+.me{background:#fff}
+.me .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:center;position:relative;z-index:1}
+.me .photo{border-radius:32px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.me .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.me .lead{font-size:19px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.badges span{background:var(--bg);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+@media(max-width:860px){.me .wrap{grid-template-columns:1fr;gap:40px}}
+
+/* réseau */
+.reseau .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:56px}
+.reseau h2{margin:0}
+@media(max-width:860px){.reseau .head{grid-template-columns:1fr;gap:12px}}
+.ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.ppl a{display:block;text-decoration:none;border-radius:26px;overflow:hidden;background:var(--cream);transition:transform .25s}
+.ppl a:hover{transform:translateY(-6px) rotate(-.6deg)}
+.ppl a:nth-child(1){background:#fbf1d6}
+.ppl a:nth-child(1) .nm{color:#c8901a}
+.ppl a:nth-child(3) .nm{color:#4a7fa6}
+.ppl a:nth-child(2){margin-top:52px;background:#f7e3e0}
+.ppl a:nth-child(3){margin-top:22px;background:#e3ecf1}
+.ppl .top{height:240px;overflow:hidden}
+.ppl .top img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.ppl .bd{padding:24px 26px 28px}
+.ppl .nm{font:italic 900 34px/1 "Playfair Display",serif;color:var(--coralD)}
+.ppl .rl{font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:10px 0 12px}
+.ppl p{font-size:15px;color:#4a433e;margin:0}
+.ppl p b{color:var(--ink)}
+@media(max-width:860px){.ppl{grid-template-columns:1fr}.ppl a:nth-child(n){margin-top:0}}
+
+/* journal */
+.j{background:#fff}
+.j .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.post{background:var(--bg);border-radius:24px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.post .im{aspect-ratio:4/3;overflow:hidden}
+.post .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.post:hover .im img{transform:scale(1.05)}
+.post .tx{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1;justify-content:space-between}
+.post b{font:700 20px/1.3 "Playfair Display",serif}
+.post span{font-size:14px;font-weight:600;color:var(--coralD)}
+@media(max-width:860px){.posts{grid-template-columns:1fr}}
+
+/* contact */
+.contact{padding:84px 0;background:#fff}
+.cbox{background:var(--peach);border-radius:36px;padding:64px 56px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;position:relative;overflow:hidden}
+.cbox ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cbox li a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:14px 18px;text-decoration:none;font-weight:500}
+.cbox li a i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;flex:none;font-size:14px}
+@media(max-width:860px){.cbox{grid-template-columns:1fr;padding:40px 26px}}
+footer{background:var(--ink);color:#e8e3de;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+
+/* ===== page La Cerise ===== */
+.eyebrow::before{display:none}
+.forma{background:#fff;overflow:hidden}
+.forma:nth-of-type(even){background:var(--bg)}
+.forma .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:center;position:relative;z-index:1}
+.forma.rev .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.forma.rev .photo{order:2}
+.forma .photo{position:relative}
+.forma .photo::before{content:"";position:absolute;inset:-18px 30px 30px -18px;background:var(--f,var(--lilac));border-radius:36px;transform:rotate(var(--r,-3deg))}
+.forma.rev .photo::before{inset:-18px -18px 30px 30px}
+.forma .photo img{position:relative;border-radius:30px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.forma h1{font-size:clamp(40px,5vw,64px);margin-bottom:10px}
+.dipl{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.dipl li{background:var(--bg);border-radius:20px;padding:16px 22px;display:flex;gap:16px;align-items:center}
+.forma:nth-of-type(even) .dipl li{background:#fff}
+.dipl li i{font-style:normal;font-size:24px}
+.dipl b{display:block;font:400 22px/1.05 "Bebas Neue",sans-serif;letter-spacing:.04em}
+.dipl span{font-size:14px;color:var(--soft)}
+.forma p{color:var(--soft)}
+.intro{font-size:18px}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts span{background:var(--bg);border-radius:20px;padding:14px 20px;font-size:14px;color:var(--soft);display:flex;flex-direction:column;gap:2px}
+.facts b{font:italic 900 30px/1 "Playfair Display",serif;color:var(--coral)}
+.tags3{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.tags3 span{color:#fff;border-radius:18px;padding:8px 22px 10px;font:italic 900 24px/1.1 "Playfair Display",serif;transform:rotate(var(--r))}
+.moves{list-style:none;padding:0;margin:24px 0;border-top:1px solid var(--line)}
+.moves li{padding:14px 0 14px 34px;border-bottom:1px solid var(--line);font:italic 700 20px/1.3 "Playfair Display",serif;color:var(--ink);position:relative}
+.moves li::before{content:"→";position:absolute;left:0;color:var(--coral);font-style:normal}
+.born{font:400 22px/1.2 "Bebas Neue",sans-serif;letter-spacing:.08em;color:var(--coral)!important;margin:10px 0 0}
+.moves.dip li{font:inherit;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.moves.dip b{font:italic 900 24px/1.2 "Playfair Display",serif;color:var(--ink)}
+.moves.dip span{font:400 18px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;color:var(--coral)}
+.punch{font:italic 900 clamp(22px,2.3vw,28px)/1.3 "Playfair Display",serif;color:var(--ink)!important;margin:6px 0 0}
+.punch em{color:var(--coral)}
+@media(max-width:900px){.forma .wrap,.forma.rev .wrap{grid-template-columns:1fr;gap:48px}.forma.rev .photo{order:0}.forma .photo{max-width:380px;margin:0 auto}}
+
+/* little things */
+.lt{background:#fff;overflow:hidden;padding-top:40px}
+.lt .ttl{position:relative;height:230px;max-width:1100px;margin:0 auto;pointer-events:none}
+.lt .ttl span{position:absolute;font:italic 900 clamp(48px,6vw,80px)/1 "Playfair Display",serif;color:rgba(56,184,158,.22);white-space:nowrap;will-change:transform}
+.lt .ttl .l1{left:6%;top:10px}.lt .ttl .l2{left:22%;top:80px}.lt .ttl .l3{left:4%;top:150px}
+.lt .fit{width:min(920px,100%);aspect-ratio:920/800;margin:-40px auto 0;position:relative}
+.lt .stage{position:absolute;left:0;top:0;width:920px;height:800px;transform-origin:0 0;transform:scale(var(--k,1))}
+.lt .olive{position:absolute;left:168px;top:78px;width:585px;height:585px;background:#566552;border-radius:58% 42% 46% 54% / 44% 52% 48% 56%;animation:morph 14s ease-in-out infinite}
+.lt .core{position:absolute;left:210px;top:120px;width:500px;height:500px;border-radius:46% 54% 52% 48% / 52% 46% 54% 48%;overflow:hidden;animation:morph 11s ease-in-out infinite reverse}
+.lt .core img{width:100%;height:100%;object-fit:cover}
+.thing{position:absolute;width:226px;height:226px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:26px;border-radius:52% 48% 44% 56% / 50% 56% 44% 50%;animation:bob 7s ease-in-out infinite,morph 16s ease-in-out infinite;z-index:2}
+.thing .e{font-size:24px;line-height:1;margin-bottom:6px}
+.thing b{font:400 20px/1.05 "Bebas Neue",sans-serif;letter-spacing:.04em;margin-bottom:6px}
+.thing p{font:13px/1.45 "Playfair Display",serif;margin:0;color:#3d3833}
+.t1{background:#ffd4c6;left:92px;top:110px}
+.t2{background:#96caa0;left:62px;top:333px;animation-delay:-2s,-4s}
+.t3{background:#ccecfe;left:347px;top:552px;animation-delay:-4s,-8s}
+.t4{background:#fedba7;left:602px;top:110px;animation-delay:-1s,-2s}
+.t5{background:#ff9e98;left:632px;top:333px;animation-delay:-3s,-6s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@media(max-width:960px){.lt .ttl{height:auto;text-align:center;margin-bottom:50px}.lt .ttl span{position:static;display:block;transform:none!important}}
+@media(max-width:600px){
+  .lt .fit{aspect-ratio:auto;margin:0}
+  .lt .stage{position:static;width:auto;height:auto;transform:none;display:grid;grid-template-columns:1fr;gap:16px;justify-items:center}
+  .lt .olive{display:none}.lt .core{position:relative;left:auto;top:auto;width:min(320px,86%);height:auto;aspect-ratio:1;margin-bottom:10px}
+  .thing{position:relative;left:auto!important;top:auto!important;width:100%;max-width:260px;height:auto;aspect-ratio:1}
+}
+
+.road{background:var(--bg);overflow:hidden;padding:72px 0}
+.road .head{text-align:center;margin-bottom:36px}
+.road .head h2{margin-bottom:6px}
+.track{display:flex;gap:20px;width:max-content;animation:slide 50s linear infinite}
+.road:hover .track{animation-play-state:paused}
+.track figure{margin:0;width:240px;aspect-ratio:3/4;border-radius:24px;overflow:hidden;flex:none}
+.track figure:nth-child(odd){transform:rotate(-2deg)}.track figure:nth-child(even){transform:rotate(2deg) translateY(14px)}
+.track img{width:100%;height:100%;object-fit:cover}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* menu Bouger Explorer S'amuser */
+.menu{gap:14px}
+.menu a.mt{flex-direction:column;align-items:center;gap:3px;padding:8px 16px 7px;border-radius:12px;transform:rotate(var(--r));transition:transform .2s,box-shadow .2s;line-height:1}
+.menu a.mt:hover{transform:rotate(0) translateY(-2px);box-shadow:0 8px 20px rgba(38,34,31,.12)}
+.menu a.mt b{font:400 21px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;font-weight:400}
+.menu a.mt small{font:600 10px/1 "Open Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.menu a.m1{background:var(--coral);color:#fff;--r:-3deg}.menu a.m1:hover{background:var(--coral)}
+.menu a.m2{background:#f9cc9b;--r:2deg}.menu a.m2:hover{background:#f9cc9b}
+.menu a.m3{background:#ecc9d8;--r:-2deg}.menu a.m3:hover{background:#ecc9d8}
+.menu a.mt[aria-current]{outline:2px solid var(--ink);outline-offset:3px}
+@media(max-width:900px){.menu.sub{height:62px;gap:10px;align-items:center}.menu.sub a.mt{border-radius:10px;padding:6px 12px 5px}.menu.sub a.mt b{font-size:18px}.menu.sub a.mt small{font-size:9px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="La Cerise en Plus, accueil"><img src="logo.png" alt="La Cerise en Plus"></a>
+    <nav class="menu top" aria-label="Menu principal">
+      <a class="mt m1" href="coaching.html"><b>Coaching 1-1</b></a>
+      <a class="mt m2" href="collectifs.html"><b>Collectifs</b></a>
+      <a class="mt m3" href="evenements.html"><b>Événements</b></a>
+    </nav>
+    <div class="hdR">
+      <a class="ig" href="https://www.instagram.com/laceriseenplus" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a class="btn coral" href="#contact">On en parle ?</a>
+    </div>
+  </div>
+  <nav class="menu sub" aria-label="Menu principal (mobile)">
+    <a class="mt m1" href="coaching.html"><b>Coaching 1-1</b></a>
+      <a class="mt m2" href="collectifs.html"><b>Collectifs</b></a>
+      <a class="mt m3" href="evenements.html"><b>Événements</b></a>
+  </nav>
+</header>
+
+<main>
+<section class="forma first">
+  <div class="blob" style="width:420px;height:420px;background:#f9b98a;right:-120px;top:-140px"></div>
+  <div class="wrap">
+    <div class="photo" style="--f:var(--peach);--r:-3deg"><img src="c-hero.jpg" alt="Marie, souriante, en randonnée à côté d'un poteau de panneaux en Nouvelle-Zélande"></div>
+    <div>
+      <div class="eyebrow">La Cerise</div>
+      <h1>Moi c'est Marie,<br><em>la cerise en plus.</em></h1>
+      <p class="intro">Coach sportive et naturopathe à Verdun. Pendant longtemps, j'ai cru que j'étais instable : j'ai voulu être web designer, puis décoratrice d'intérieur, puis naturopathe…</p>
+      <p class="punch">En réalité, je n'étais pas perdue.<br><em>J'étais en train d'explorer.</em></p>
+      <div class="tags3"><span style="background:var(--coral);--r:-4deg">Bouger</span><span style="background:var(--orange);--r:3deg">Explorer</span><span style="background:#d98fb0;--r:-2deg">S'amuser</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="forma rev">
+  <div class="wrap">
+    <div class="photo" style="--f:#fbe5b8;--r:3deg"><img src="c-sunset.jpg" alt="Marie sur une plage au coucher du soleil, bras ouverts"></div>
+    <div>
+      <div class="eyebrow">Mon histoire</div>
+      <h2>Changer de cap, <em>et apprendre en chemin.</em></h2>
+      <p>J'ai changé de pays, de métiers, de repères et de routines. J'ai appris à m'adapter, à sortir de ma zone de confort, et compris que ce qui m'intéresse vraiment, c'est <b style="color:var(--ink)">tout ce qui aide à se sentir mieux dans sa vie.</b> Aujourd'hui, je crois que tout est lié.</p>
+      <ul class="moves">
+        <li>Une habitude qui change une journée</li>
+        <li>Une randonnée qui change notre regard</li>
+        <li>Une séance de sport qui redonne confiance</li>
+      </ul>
+      <p class="punch">Je crois aux petits mouvements.</p><p class="born">La Cerise en Plus est née de cette conviction.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lt">
+  <div class="ttl" aria-label="Little things that make me… me !">
+    <span class="l1" data-sp="-0.12">Little things</span>
+    <span class="l2" data-sp="0.08">that make me…</span>
+    <span class="l3" data-sp="-0.05">me !</span>
+  </div>
+  <div class="wrap">
+    <div class="fit"><div class="stage">
+      
+      <div class="core"><img src="c-gainage.jpg" alt="Marie en planche sur un tapis, tout sourire"></div>
+      <div class="thing t1"><div class="e" aria-hidden="true">💆‍♀️</div><b>Fan de bien-être holistique</b><p>Formée au massage thaï, j'adore explorer les liens entre corps, esprit et environnement.</p></div>
+      <div class="thing t2"><div class="e" aria-hidden="true">🌍</div><b>Globe-trotteuse dans l'âme</b><p>J'ai vécu sur 4 continents et visité plus de 15 pays.</p></div>
+      <div class="thing t3"><div class="e" aria-hidden="true">✍️</div><b>Passion organisation</b><p>J'ai une note pour presque tout dans ma vie… même mes playlists de saison.</p></div>
+      <div class="thing t4"><div class="e" aria-hidden="true">🎥</div><b>YouTube addict</b><p>Mon moteur de recherche préféré pour le sport, les recettes… et l'organisation.</p></div>
+      <div class="thing t5"><div class="e" aria-hidden="true">💪</div><b>Plank queen</b><p>Un jour, j'ai tenu une planche dynamique pendant 46 minutes. Oui, vraiment…</p></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="road" aria-label="Quelques photos de voyage">
+  <div class="head"><div class="eyebrow">Carnet de route</div><h2>Bouger, <em>partout.</em></h2></div>
+  <div class="track">
+    <figure><img src="c-poirier-plage.jpg" alt="" loading="lazy"></figure><figure><img src="c-bateau.jpg" alt="" loading="lazy"></figure><figure><img src="c-course.jpg" alt="" loading="lazy"></figure><figure><img src="c-laptop.jpg" alt="" loading="lazy"></figure><figure><img src="c-thai.jpg" alt="" loading="lazy"></figure><figure><img src="c-montagne.jpg" alt="" loading="lazy"></figure><figure><img src="c-sunset.jpg" alt="" loading="lazy"></figure><figure><img src="c-poirier-plage.jpg" alt="" loading="lazy"></figure><figure><img src="c-bateau.jpg" alt="" loading="lazy"></figure><figure><img src="c-course.jpg" alt="" loading="lazy"></figure><figure><img src="c-laptop.jpg" alt="" loading="lazy"></figure><figure><img src="c-thai.jpg" alt="" loading="lazy"></figure><figure><img src="c-montagne.jpg" alt="" loading="lazy"></figure><figure><img src="c-sunset.jpg" alt="" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="forma">
+  <div class="wrap">
+    <div class="photo" style="--f:var(--lilac);--r:-3deg"><img src="c-assise.jpg" alt="Marie, souriante, assise en tailleur sur un tapis dans un parc"></div>
+    <div>
+      <div class="eyebrow">Mes formations</div>
+      <h2>Toujours en train <em>d'apprendre.</em></h2>
+      <ul class="moves dip">
+        <li><b>Naturopathie</b><span>Certification Spirivie, 200 h</span></li>
+        <li><b>Personal Trainer</b><span>Diplômée Ataraxia</span></li>
+      </ul>
+      <p>Je continue à me former en anatomie, entraînement, nutrition et habitudes de vie, pour te proposer un accompagnement toujours plus cohérent et personnalisé.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cbox">
+      <div class="blob" style="width:300px;height:300px;background:#f2768a;right:-80px;top:-80px;opacity:.45"></div>
+      <div style="position:relative">
+        <h2>Et si on en <em>parlait ?</em></h2>
+        <p>Si tu te demandes si c'est fait pour toi, le plus simple est d'échanger. Sans engagement : juste une conversation pour faire connaissance et voir si je peux t'aider.</p>
+        <a class="btn dark arr" href="#">Réserver mon appel</a>
+      </div>
+      <ul style="position:relative">
+        <li><a href="mailto:marie@laceriseenplus.com"><i>@</i>marie@laceriseenplus.com</a></li>
+        <li><a href="https://www.instagram.com/laceriseenplus"><i>IG</i>@laceriseenplus</a></li>
+        <li><a href="https://www.youtube.com/@laceriseenplus"><i>▶</i>YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 La Cerise en Plus · Verdun, Montréal</span>
+    <nav aria-label="Pied de page"><a href="coaching.html">Coaching 1-1</a><a href="collectifs.html">Collectifs</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="index.html#journal">Journal</a></nav>
+  </div>
+</footer>
+<script>
+(() => {
+  const fit0=document.querySelector('.lt .fit'),st0=document.querySelector('.lt .stage');
+  const k0=()=>st0.style.setProperty('--k', innerWidth<=600?1:fit0.clientWidth/920); k0(); addEventListener('resize',k0);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const ls=[...document.querySelectorAll('.lt .ttl span')];
+  const sec=document.querySelector('.lt');
+  const f=()=>{ if(innerWidth<960){ls.forEach(l=>l.style.transform='');return;}
+    const r=sec.getBoundingClientRect(); const d=r.top-innerHeight/2;
+    ls.forEach(l=>l.style.transform=`translateX(${d*parseFloat(l.dataset.sp)}px)`); };
+  addEventListener('scroll',f,{passive:true}); addEventListener('resize',f); f();
+})();
+</script>
+<script>
+(() => {
+  const h=document.querySelector('header');
+  const set=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');
+  const sc=()=>h.classList.toggle('scrolled',scrollY>10);
+  set(); sc(); addEventListener('resize',set); addEventListener('scroll',sc,{passive:true});
+})();
+</script>
+</body>
+</html>

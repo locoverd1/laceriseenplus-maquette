@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette page d'accueil</title>
+<meta name="claude:search" content="Maquette de page d'accueil pour une coach sportive et naturopathe à Verdun. Ouverture avec photo en forme organique et grand titre serif, trois offres en cartes photo, mini-quiz ludique, encart chalet d'hiver, avis clients, présentation, réseau de praticiennes et contact. Couleurs corail, lilas et pêche, polices Playfair Display, Bebas Neue et Open Sans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#f7f4ef;--white:#fff;--ink:#26221f;--soft:#625b55;--line:#ebe5dc;
+--coral:#e8606c;--coralD:#c94452;--lilac:#efd3df;--peach:#f9d2a8;--orange:#ee9a45;--cream:#fff4d8;--logo:#e07a7a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Open Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:0 0 .45em}
+h2{font-size:clamp(34px,4.4vw,54px)}
+h3{font-size:24px}
+h1 em,h2 em{font-style:italic;font-weight:900;color:var(--coral)}
+p{margin:0 0 1em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.center{text-align:center}
+.center p{margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--coralD);margin-bottom:16px}
+.eyebrow::before{display:none}
+.muted{color:var(--soft)}
+.note{font-size:13px;color:var(--soft);font-style:italic}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.arr::after{content:"→"}
+section{padding:84px 0;position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none;z-index:0}
+
+/* header */
+header{background:transparent;position:sticky;top:0;z-index:20;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(255,255,255,.94);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(38,34,31,.06)}
+main>section:first-child{margin-top:calc(-1 * var(--hh,78px));padding-top:calc(var(--hh,78px) + 56px)!important}
+.bar{display:flex;align-items:center;gap:24px;height:78px}
+.logo{display:block;flex:none;line-height:0}
+.logo img{height:62px;width:auto}
+.menu{display:flex;gap:2px;margin:0 auto;align-items:center}
+.menu a{font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.05em;text-decoration:none;padding:10px 12px;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;transition:background .2s}
+.menu a:hover{background:var(--bg)}
+.menu i{width:7px;height:7px;border-radius:50%;flex:none}
+.hdR{display:flex;align-items:center;gap:10px;flex:none}
+.ig{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;text-decoration:none;border:1px solid var(--line)}
+.ig svg{width:18px;height:18px}
+.menu.sub{display:none}
+@media(max-width:1180px){.ig{display:none}.bar{gap:12px}.menu a{padding:10px 9px;font-size:18px}}
+@media(max-width:900px){
+  .bar{height:66px}
+  .logo img{height:50px}
+  .menu.top{display:none}
+  .hdR{margin-left:auto}
+  .menu.sub{display:flex;justify-content:center;gap:0;margin:0;padding:0 12px;height:46px;border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .menu.sub::-webkit-scrollbar{display:none}
+  .menu.sub a{font-size:17px;padding:8px 10px;border-radius:0}
+}
+@media(max-width:560px){.menu.sub{justify-content:flex-start}.hdR .btn{padding:0 16px;min-height:44px;font-size:16px}}
+
+/* hero */
+.hero{padding:64px 0 84px;background:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(46px,6.4vw,82px);margin-bottom:22px}
+.hero h1 em{display:block}
+.hero .lead{font-size:19px;color:var(--soft);max-width:520px;margin-bottom:32px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:14px;color:var(--soft)}
+.trust b{color:var(--ink)}
+.trust .st{color:var(--orange);letter-spacing:2px;font-size:16px}
+.visual{position:relative;max-width:500px;justify-self:end;width:100%}
+.arch{aspect-ratio:4/5;border-radius:58% 42% 46% 54% / 44% 52% 48% 56%;overflow:hidden;background:var(--lilac)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;animation:zoom 16s ease-in-out infinite alternate}
+.arch{animation:morph 12s ease-in-out infinite}
+.mini{animation:float 6s ease-in-out infinite}
+.sticker{animation:float2 7s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:58% 42% 46% 54% / 44% 52% 48% 56%}33%{border-radius:46% 54% 58% 42% / 54% 44% 56% 46%}66%{border-radius:52% 48% 40% 60% / 46% 58% 42% 54%}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes float{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-12px)}}
+@keyframes float2{0%,100%{transform:rotate(6deg) translateY(0)}50%{transform:rotate(3deg) translateY(8px)}}
+.mini{position:absolute;width:36%;aspect-ratio:4/5;border-radius:999px;overflow:hidden;border:6px solid #fff;left:-12%;bottom:4%;transform:rotate(-7deg);box-shadow:0 14px 40px rgba(0,0,0,.12)}
+.mini img{width:100%;height:100%;object-fit:cover}
+.sticker{position:absolute;right:-6%;top:12%;background:var(--coral);color:#fff;border-radius:20px;padding:12px 18px;font:italic 900 20px/1.15 "Playfair Display",serif;transform:rotate(6deg);box-shadow:0 12px 30px rgba(232,96,108,.35)}
+.sticker small{display:block;font:400 15px "Bebas Neue",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-style:normal;opacity:.85}
+@media(max-width:900px){.hero{padding-top:40px}.hero .wrap{grid-template-columns:1fr;gap:56px}.visual{justify-self:center;max-width:400px}.mini{left:-6%}.sticker{right:-2%}}
+
+/* offres */
+.moment{padding:84px 0 56px}
+.moment h2{margin-bottom:10px}
+.swap{display:inline-block;background:var(--coral);color:#fff;border-radius:16px;padding:0 16px 6px;font-style:italic;font-weight:500;transform:rotate(-2deg);transition:opacity .25s}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:52px}
+.offer{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4;display:block;text-decoration:none;color:#fff}
+.offer img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.offer:hover img{transform:scale(1.04)}
+.offer::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(20,14,12,.7))}
+.offer .cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:1}
+.offer .cap b{display:block;font:800 28px/1.1 "Playfair Display",serif;margin-bottom:4px}
+.offer .cap span{font-size:15px;opacity:.92}
+.offer .pill{position:absolute;top:18px;left:18px;z-index:1;border-radius:999px;padding:7px 14px;font:400 16px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.col{background:#fff;border-radius:24px;padding:28px 28px 22px;display:flex;flex-direction:column}
+.col h3{font-size:22px;margin-bottom:10px}
+.col p,.col ul{color:var(--soft);font-size:15px}
+.col ul{margin:0 0 16px;padding-left:18px}
+.col li{margin:4px 0}
+.col .more{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:15px;text-decoration:none;border-top:1px solid var(--line);padding-top:14px}
+.col .more i{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coral);color:#fff}
+@media(max-width:900px){.offers,.cols{grid-template-columns:1fr}.offer{aspect-ratio:4/3}}
+
+/* manifeste */
+.mani{background:#fff;overflow:hidden}
+.mani .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:center;position:relative;z-index:1}
+.chips{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-left:12px}
+.chips span{font:italic 900 clamp(32px,4vw,48px)/1 "Playfair Display",serif;padding:12px 30px 16px;border-radius:24px;color:#fff}
+.chips span:nth-child(1){background:var(--coral);transform:rotate(-4deg)}
+.chips span:nth-child(2){background:var(--orange);transform:rotate(3deg);margin-left:48px}
+.chips span:nth-child(3){background:#d98fb0;transform:rotate(-3deg);margin-left:20px}
+.mani .big{font:400 clamp(18px,1.6vw,20px)/1.75 "Open Sans",sans-serif;color:var(--soft);max-width:560px}
+.mani .big strong{display:block;font:800 clamp(26px,2.8vw,34px)/1.2 "Playfair Display",serif;color:var(--ink);margin-bottom:14px;letter-spacing:-.01em}
+.mani .sign{font:italic 900 clamp(26px,3vw,36px)/1.1 "Playfair Display",serif;color:var(--coral);margin-top:8px}
+@media(max-width:860px){.mani .wrap{grid-template-columns:1fr;gap:40px}}
+
+/* quiz */
+.quiz{background:#fff}
+.qbox{background:var(--peach);border-radius:36px;padding:56px clamp(22px,5vw,64px);position:relative;overflow:hidden}
+.qbox h2{margin:0 0 6px;position:relative}
+.qbox .sub{position:relative;margin-bottom:30px;color:var(--soft)}
+.qbar{height:8px;background:rgba(255,255,255,.6);border-radius:9px;margin-bottom:26px;position:relative;overflow:hidden}
+.qbar i{position:absolute;inset:0 auto 0 0;background:var(--coral);border-radius:9px;transition:width .3s}
+.qq{font:700 clamp(20px,2.4vw,26px)/1.25 "Playfair Display",serif;margin-bottom:18px;position:relative}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
+.opts button{background:#fff;border:0;border-radius:22px;padding:22px 18px;min-height:120px;font:500 16px/1.35 "Open Sans",sans-serif;color:var(--ink);cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
+.opts button span{font-size:32px;line-height:1}
+.opts button:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+@media(max-width:760px){.opts{grid-template-columns:1fr}.opts button{min-height:0;flex-direction:row;align-items:center}}
+.res{background:#fff;border-radius:26px;padding:30px;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.res .em{font-size:60px;line-height:1}
+.res .tg{font:400 18px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--coralD)}
+.res .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:600px){.res{grid-template-columns:1fr}}
+
+/* chalet */
+.chalet{background:var(--cream);overflow:hidden;padding:96px 0}
+.chalet .in{position:relative;z-index:1;max-width:760px;margin:0 auto;text-align:center}
+.date{display:inline-block;background:var(--coral);color:#fff;border-radius:999px;padding:9px 18px 7px;font:400 18px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;margin-bottom:22px}
+.chalet h2{font-size:clamp(40px,5.6vw,66px)}
+.chalet .lead-c{font-size:18px;color:var(--soft);max-width:600px;margin:0 auto}
+.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:34px 0 38px}
+.tags span{color:#fff;border-radius:18px;padding:11px 20px;font:600 15px/1.2 "Open Sans",sans-serif;transform:rotate(var(--r));transition:transform .2s}
+.tags span:hover{transform:rotate(0) scale(1.05)}
+.tags b{font-weight:800;font-size:19px;margin-right:3px}
+.flake{position:absolute;font-size:28px;opacity:.5;z-index:0}
+
+/* avis */
+.avis{background:#fff}
+.avis .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.avis .head h2{margin:0}
+.score{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:10px 18px;font-size:14px;text-decoration:none}
+.score .st{color:var(--orange);letter-spacing:2px}
+.masonry{columns:3 300px;column-gap:20px}
+.rv{break-inside:avoid;background:var(--bg);border-radius:24px;padding:26px 26px 22px;margin:0 0 20px;border:0;box-shadow:none}
+.rv .st{color:var(--orange);letter-spacing:2px;font-size:15px}
+.rv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.6}
+.rv figcaption{font-size:13px;color:var(--soft);font-weight:500}
+.rv.ph blockquote{color:var(--soft);font-style:italic}
+
+/* marie */
+.me{background:#fff}
+.me .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:center;position:relative;z-index:1}
+.me .photo{border-radius:32px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.me .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.me .lead{font-size:19px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.badges span{background:var(--bg);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+@media(max-width:860px){.me .wrap{grid-template-columns:1fr;gap:40px}}
+
+/* réseau */
+.reseau .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:56px}
+.reseau h2{margin:0}
+@media(max-width:860px){.reseau .head{grid-template-columns:1fr;gap:12px}}
+.ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.ppl a{display:block;text-decoration:none;border-radius:26px;overflow:hidden;background:var(--cream);transition:transform .25s}
+.ppl a:hover{transform:translateY(-6px) rotate(-.6deg)}
+.ppl a:nth-child(1){background:#fbf1d6}
+.ppl a:nth-child(1) .nm{color:#c8901a}
+.ppl a:nth-child(3) .nm{color:#4a7fa6}
+.ppl a:nth-child(2){margin-top:52px;background:#f7e3e0}
+.ppl a:nth-child(3){margin-top:22px;background:#e3ecf1}
+.ppl .top{height:240px;overflow:hidden}
+.ppl .top img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.ppl .bd{padding:24px 26px 28px}
+.ppl .nm{font:italic 900 34px/1 "Playfair Display",serif;color:var(--coralD)}
+.ppl .rl{font:400 19px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:10px 0 12px}
+.ppl p{font-size:15px;color:#4a433e;margin:0}
+.ppl p b{color:var(--ink)}
+@media(max-width:860px){.ppl{grid-template-columns:1fr}.ppl a:nth-child(n){margin-top:0}}
+
+/* journal */
+.j{background:#fff}
+.j .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.post{background:var(--bg);border-radius:24px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.post .im{aspect-ratio:4/3;overflow:hidden}
+.post .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.post:hover .im img{transform:scale(1.05)}
+.post .tx{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1;justify-content:space-between}
+.post b{font:700 20px/1.3 "Playfair Display",serif}
+.post span{font-size:14px;font-weight:600;color:var(--coralD)}
+@media(max-width:860px){.posts{grid-template-columns:1fr}}
+
+/* contact */
+.contact{padding:84px 0;background:#fff}
+.cbox{background:var(--peach);border-radius:36px;padding:64px 56px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;position:relative;overflow:hidden}
+.cbox ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cbox li a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:14px 18px;text-decoration:none;font-weight:500}
+.cbox li a i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;flex:none;font-size:14px}
+@media(max-width:860px){.cbox{grid-template-columns:1fr;padding:40px 26px}}
+footer{background:var(--ink);color:#e8e3de;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+
+/* menu Bouger Explorer S'amuser */
+.menu{gap:14px}
+.menu a.mt{flex-direction:column;align-items:center;gap:3px;padding:8px 16px 7px;border-radius:12px;transform:rotate(var(--r));transition:transform .2s,box-shadow .2s;line-height:1}
+.menu a.mt:hover{transform:rotate(0) translateY(-2px);box-shadow:0 8px 20px rgba(38,34,31,.12)}
+.menu a.mt b{font:400 21px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;font-weight:400}
+.menu a.mt small{font:600 10px/1 "Open Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.menu a.m1{background:var(--coral);color:#fff;--r:-3deg}.menu a.m1:hover{background:var(--coral)}
+.menu a.m2{background:#f9cc9b;--r:2deg}.menu a.m2:hover{background:#f9cc9b}
+.menu a.m3{background:#ecc9d8;--r:-2deg}.menu a.m3:hover{background:#ecc9d8}
+.menu a.mt[aria-current]{outline:2px solid var(--ink);outline-offset:3px}
+@media(max-width:900px){.menu.sub{height:62px;gap:10px;align-items:center}.menu.sub a.mt{border-radius:10px;padding:6px 12px 5px}.menu.sub a.mt b{font-size:18px}.menu.sub a.mt small{font-size:9px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#" aria-label="La Cerise en Plus, accueil"><img src="logo.png" alt="La Cerise en Plus"></a>
+    <nav class="menu top" aria-label="Menu principal">
+      <a class="mt m1" href="coaching.html"><b>Coaching 1-1</b></a>
+      <a class="mt m2" href="collectifs.html"><b>Collectifs</b></a>
+      <a class="mt m3" href="evenements.html"><b>Événements</b></a>
+    </nav>
+    <div class="hdR">
+      <a class="ig" href="https://www.instagram.com/laceriseenplus" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a class="btn coral" href="#contact">On en parle ?</a>
+    </div>
+  </div>
+  <nav class="menu sub" aria-label="Menu principal (mobile)">
+    <a class="mt m1" href="coaching.html"><b>Coaching 1-1</b></a>
+      <a class="mt m2" href="collectifs.html"><b>Collectifs</b></a>
+      <a class="mt m3" href="evenements.html"><b>Événements</b></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="blob" style="width:460px;height:460px;background:#f9b98a;right:-60px;top:-120px"></div>
+  <div class="blob" style="width:380px;height:380px;background:#f2a3b4;right:280px;bottom:-160px"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Coach sportive &amp; naturopathe · Verdun, Montréal</div>
+      <h1>Le mouvement, <em>comme point de départ.</em></h1>
+      <p class="lead">Je t'aide à remettre du mouvement dans ta vie et à construire un quotidien dans lequel tu te sens bien. Grâce au sport, mais pas seulement : habitudes, alimentation, mindset.</p>
+      <div class="row">
+        <a class="btn coral arr" href="#contact">Réserver mon appel découverte</a>
+        <a class="btn" href="#offres">Découvrir mon approche</a>
+      </div>
+      <div class="trust"><span class="st" aria-hidden="true">★★★★★</span><span><b>Excellent</b> sur Google · 10 avis</span></div>
+    </div>
+    <div class="visual">
+      <div class="arch"><img src="hero.jpg" alt="Deux femmes se tapent dans la main dans un parc"></div>
+      <div class="mini"><img src="bulle.jpg" alt="Marie, en extérieur"></div>
+    </div>
+  </div>
+</section>
+
+<section class="moment" id="offres">
+  <div class="wrap">
+    <h2 class="center">Un moment pour <span class="swap" id="swap">toi</span></h2>
+    <p class="center muted">Seule, en équipe ou entre filles : trois façons de bouger avec moi.</p>
+    <div class="offers">
+      <a class="offer" href="coaching.html">
+        <span class="pill" style="background:var(--coral);color:#fff">En 1-1</span>
+        <img src="coaching.jpg" alt="Marie accompagne une cliente qui fait l'équilibre sur les mains dans un parc">
+        <span class="cap"><b>Coaching 1-1</b><span>Toi, moi et ton rythme</span></span>
+      </a>
+      <a class="offer" href="collectifs.html">
+        <span class="pill" style="background:var(--peach)">En groupe</span>
+        <img src="entreprise.jpg" alt="Marie à son ordinateur, souriante">
+        <span class="cap"><b>Collectifs</b><span>Bouger ensemble, ça motive</span></span>
+      </a>
+      <a class="offer" href="evenements.html">
+        <span class="pill" style="background:var(--lilac)">Ensemble</span>
+        <img src="evenements.jpg" style="object-position:22% 50%" alt="Deux femmes discutent et rient autour d'un thé sur un canapé">
+        <span class="cap"><b>Événements</b><span>Se retrouver entre filles</span></span>
+      </a>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <h3>Coaching 1-1</h3>
+        <p>Douze semaines rien que pour toi. On fait le point ensemble, puis on avance pas à pas : du mouvement qui te ressemble, des habitudes qui tiennent et un mindset plus doux avec toi-même. À Verdun ou à distance.</p>
+        <a class="more" href="coaching.html">Voir le détail <i>→</i></a>
+      </div>
+      <div class="col">
+        <h3>Collectifs</h3>
+        <p>Des cours en groupe au parc et des ateliers pour les entreprises : team building, séances qui défoulent et Lunch &amp; Talk. L'énergie du groupe, en mieux.</p>
+        <a class="more" href="collectifs.html">Voir le détail <i>→</i></a>
+      </div>
+      <div class="col">
+        <h3>Événements</h3>
+        <p>Ateliers, sorties, week-ends et moments chill : une communauté de plus de 120 filles à Verdun, pour bouger, rire et se rencontrer tout au long de l'année.</p>
+        <a class="more" href="evenements.html">Voir le détail <i>→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mani">
+  <div class="blob" style="width:380px;height:380px;background:#f9b98a;right:-80px;top:20px"></div>
+  <div class="wrap">
+    <div class="chips" aria-label="Bouger, explorer, s'amuser"><span>Bouger</span><span>Explorer</span><span>S'amuser</span></div>
+    <div>
+      <p class="big"><strong>Le mouvement n'est pas une question de performance ou d'apparence.</strong>C'est parfois ce qui remet les choses en place quand tout devient flou : respirer un peu mieux, clarifier ce qu'on ressent, revenir dans son corps quand la tête est trop pleine.</p>
+      <div class="sign">Pas un équilibre parfait. Le tien.</div>
+    </div>
+  </div>
+</section>
+
+<section class="chalet" id="chalet">
+  <div class="blob" style="width:420px;height:420px;background:#f2a3b4;left:-140px;top:-100px"></div>
+  <div class="blob" style="width:420px;height:420px;background:#f9b98a;right:-140px;bottom:-140px"></div>
+  <span class="flake" style="left:12%;top:22%" aria-hidden="true">❄</span>
+  <span class="flake" style="right:14%;top:30%" aria-hidden="true">❄</span>
+  <span class="flake" style="left:20%;bottom:18%" aria-hidden="true">❄</span>
+  <div class="wrap">
+    <div class="in">
+      <span class="date">19 au 21 mars 2027 · Estrie</span>
+      <h2>Chalet d'hiver <em>entre filles</em></h2>
+      <p class="lead-c">Trois jours au chalet pour souffler, bouger et rire ensemble. Au programme : mouvement et journaling avec moi, yoga doux et Yoga Nidra avec Marine, spa, bons repas végétariens et feu de camp.<br>Tu viens comme tu es, aucun niveau sportif requis.</p>
+      <div class="tags"><span style="background:var(--coral);--r:-4deg"><b>549 $</b> en chambre partagée</span><span style="background:var(--orange);--r:3deg"><b>649 $</b> en chambre solo</span><span style="background:#d98fb0;--r:-2deg"><b>9</b> places seulement</span></div>
+      <a class="btn dark arr" href="chalet.html">Découvre l'aventure</a>
+    </div>
+  </div>
+</section>
+
+<section class="me" id="marie">
+  <div class="blob" style="width:340px;height:340px;background:#f2a3b4;left:-100px;bottom:0"></div>
+  <div class="wrap">
+    <div class="photo"><img src="marie.jpg" alt="Marie, souriante, montre son biceps dans un parc"></div>
+    <div>
+      <div class="eyebrow">À propos</div>
+      <h2>Moi c'est Marie, <em>la cerise en plus.</em></h2>
+      <p class="lead">Formée en personal training et en naturopathie, j'ai à cœur de remettre le mouvement au cœur du quotidien, de façon simple, accessible et surtout en s'amusant !</p>
+      <p class="muted">À travers mes cours et mes ateliers, j'aime transmettre mon énergie et donner envie à chacun de prendre soin de soi.</p>
+      <div class="badges"><span>Personal training</span><span>Naturopathie</span><span>Verdun, Montréal</span></div>
+      <a class="btn dark arr" href="#contact">Réserver mon appel découverte</a>
+    </div>
+  </div>
+</section>
+
+<section class="quiz" id="quiz">
+  <div class="wrap">
+    <div class="qbox">
+      <div class="blob" style="width:320px;height:320px;background:#f2768a;right:-90px;top:-90px;opacity:.6"></div>
+      <h2>Ta cerise à toi, <em>c'est quoi ?</em></h2>
+      <p class="sub">3 questions, 20 secondes, et je te dis par où commencer.</p>
+      <div id="qz"></div>
+    </div>
+  </div>
+</section>
+
+<section class="avis">
+  <div class="wrap">
+    <div class="head">
+      <h2>Ce que vous <em>partagez</em></h2>
+      <a class="score" href="#"><span class="st" aria-hidden="true">★★★★★</span><b>Excellent</b> · 10 avis Google</a>
+    </div>
+    <div class="masonry" id="avis"></div>
+    <p class="note">Emplacements à remplir : envoie-moi 5 ou 6 de tes avis Google préférés (texte + prénom) et je les place ici.</p>
+  </div>
+</section>
+
+<section class="reseau">
+  <div class="wrap">
+    <div class="head">
+      <h2>Mon réseau <em>de confiance</em></h2>
+      <p class="muted" style="margin:0"><b style="color:var(--ink)">Prendre soin de soi, c'est aussi savoir s'entourer.</b> Des personnes dont j'aime l'approche et le travail, vers qui je serais ravie de t'orienter.</p>
+    </div>
+    <div class="ppl">
+      <a href="https://www.marinefarge.com/"><div class="top"><img src="marine.jpg" alt="Marine en méditation dans un parc" loading="lazy"></div><div class="bd"><div class="nm">Marine</div><div class="rl">Yoga &amp; mouvement</div><p><b>Bien plus que du yoga.</b> Massage, étirements, respiration et pleine conscience pour reconnecter au corps et apaiser le mental.</p></div></a>
+      <a href="https://www.instagram.com/sensa.ergo/"><div class="top"><img src="marion.jpg" alt="Marion, souriante, tend la main" loading="lazy"></div><div class="bd"><div class="nm">Marion</div><div class="rl">Ergothérapie</div><p><b>Routines et mouvement contre le stress.</b> Son expertise d'ergo et son vécu de l'anxiété, pour se sentir mieux au quotidien.</p></div></a>
+      <a href="https://www.instagram.com/lucietardy_fertility/"><div class="top"><img src="lucie.jpg" alt="Lucie, souriante, assise sur un tapis de yoga" loading="lazy"></div><div class="bd"><div class="nm">Lucie</div><div class="rl">Naturopathie &amp; fertilité</div><p><b>Comprendre son corps.</b> Une approche globale et personnalisée pour accompagner les femmes et leur fertilité.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="j" id="journal">
+  <div class="wrap">
+    <div class="head">
+      <h2 style="margin:0">À lire <em>en ce moment</em></h2>
+      <a class="btn arr" href="#">Tous les articles</a>
+    </div>
+    <div class="posts">
+      <a class="post" href="https://laceriseenplus.com/plaisir-quotidien/"><div class="im"><img src="collectif.jpg" alt="" loading="lazy"></div><div class="tx"><b>Bordel, que c'est bon de s'amuser !</b><span>Lire l'article →</span></div></a>
+      <a class="post" href="https://laceriseenplus.com/camp-retraite-sejour-bien-etre/"><div class="im"><img src="tapis.jpg" alt="" loading="lazy"></div><div class="tx"><b>Camp, retraite, séjour bien-être : quelle différence ?</b><span>Lire l'article →</span></div></a>
+      <a class="post" href="https://laceriseenplus.com/coach-sportif/"><div class="im"><img src="un-a-un.jpg" alt="" loading="lazy"></div><div class="tx"><b>Pourquoi je ne veux pas seulement être ta coach sportive</b><span>Lire l'article →</span></div></a>
+    </div>
+    <p class="note" style="margin-top:18px">Photos provisoires : dans le vrai site, chaque article aura sa propre photo.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cbox">
+      <div class="blob" style="width:300px;height:300px;background:#f2768a;right:-80px;top:-80px;opacity:.45"></div>
+      <div style="position:relative">
+        <h2>On imagine quelque chose <em>ensemble ?</em></h2>
+        <p>Pour toi, pour ton équipe ou pour un événement : écris-moi, ou réserve ton appel découverte gratuit.</p>
+        <a class="btn dark arr" href="#">Réserver mon appel</a>
+      </div>
+      <ul style="position:relative">
+        <li><a href="mailto:marie@laceriseenplus.com"><i>@</i>marie@laceriseenplus.com</a></li>
+        <li><a href="https://www.instagram.com/laceriseenplus"><i>IG</i>@laceriseenplus</a></li>
+        <li><a href="https://www.youtube.com/@laceriseenplus"><i>▶</i>YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 La Cerise en Plus · Verdun, Montréal</span>
+    <nav aria-label="Pied de page"><a href="coaching.html">Coaching 1-1</a><a href="collectifs.html">Collectifs</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="#journal">Journal</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+  const words = ["toi", "bouger", "ton équipe", "s'amuser", "souffler"];
+  const sw = document.getElementById("swap");
+  let wi = 0;
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    setInterval(() => {
+      sw.style.opacity = 0;
+      setTimeout(() => { wi = (wi + 1) % words.length; sw.textContent = words[wi]; sw.style.opacity = 1; }, 250);
+    }, 2200);
+  }
+
+  const cols = ["var(--coral)", "var(--orange)", "#d98fb0", "var(--peach)", "var(--lilac)", "var(--coral)"];
+  document.getElementById("avis").innerHTML = cols.map((c, i) =>
+    `<figure class="rv ph" style="--c:${c}"><div class="st" aria-hidden="true">★★★★★</div><blockquote>Ton avis Google n°${i + 1} ici${i % 2 ? ", un plus long, pour voir comment les cartes s'empilent joliment en colonnes, comme chez Marine." : "."}</blockquote><figcaption>Prénom · Avis Google</figcaption></figure>`).join("");
+
+  const Q = [
+    ["Un dimanche idéal, tu le passes…", [["🛋️","À ma façon, avec un plan rien que pour moi","a"],["🤸‍♀️","À bouger en gang, ça me motive","b"],["🏕️","Loin de la ville, avec de nouvelles copines","c"]]],
+    ["Ce qui te ferait le plus de bien en ce moment ?", [["🎯","Un coup de pouce pour enfin tenir mes habitudes","a"],["⚡","Retrouver de l'énergie, au boulot comme ailleurs","b"],["🔥","Souffler, rire et déconnecter","c"]]],
+    ["Ton rapport au sport, en un mot ?", [["🌱","Je (re)commence","a"],["🎉","Si c'est fun, je suis là","b"],["🧘‍♀️","J'ai surtout besoin de ralentir","c"]]]
+  ];
+  const R = {
+    a: ["🍒","Coaching 1-1","Ta cerise, c'est un plan rien qu'à toi","12 semaines à ton rythme : programme sportif, habitudes, alimentation et mindset, avec moi à tes côtés.","Découvrir le coaching","#offres"],
+    b: ["⚡","Collectifs","Ta cerise, c'est l'énergie du groupe","Des séances qui défoulent, du team building et des ateliers Lunch & Talk. Parles-en à ton équipe !","Voir les formules","#offres"],
+    c: ["🏕️","Événements","Ta cerise, c'est la bulle entre filles","Le chalet en Estrie du 19 au 21 mars, et plus de 120 filles de Verdun pour bouger et papoter.","Voir le chalet","#chalet"]
+  };
+  const box = document.getElementById("qz");
+  let step = 0, score = {a:0,b:0,c:0};
+  const draw = () => {
+    if (step < Q.length) {
+      const [q, opts] = Q[step];
+      box.innerHTML = `<div class="qbar" aria-hidden="true"><i style="width:${(step/Q.length)*100}%"></i></div><div class="qq">${q}</div><div class="opts">` +
+        opts.map(([e,t,k]) => `<button type="button" data-k="${k}"><span aria-hidden="true">${e}</span>${t}</button>`).join("") + `</div>`;
+    } else {
+      const k = Object.keys(score).sort((x,y) => score[y]-score[x])[0];
+      const [e,tg,h,p,cta,href] = R[k];
+      box.innerHTML = `<div class="qbar" aria-hidden="true"><i style="width:100%"></i></div><div class="res" aria-live="polite"><div class="em" aria-hidden="true">${e}</div><div><div class="tg">${tg}</div><h3 style="margin:6px 0">${h}</h3><p style="margin:0;color:var(--soft)">${p}</p><div class="row"><a class="btn dark arr" href="${href}">${cta}</a><button class="btn" type="button" id="again">Refaire le quiz</button></div></div></div>`;
+    }
+  };
+  box.addEventListener("click", ev => {
+    const b = ev.target.closest("button"); if (!b) return;
+    if (b.id === "again") { step = 0; score = {a:0,b:0,c:0}; draw(); return; }
+    score[b.dataset.k]++; step++; draw();
+  });
+  draw();
+}
+</script>
+<script>
+(() => {
+  const h=document.querySelector('header');
+  const set=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');
+  const sc=()=>h.classList.toggle('scrolled',scrollY>10);
+  set(); sc(); addEventListener('resize',set); addEventListener('scroll',sc,{passive:true});
+})();
+</script>
+</body>
+</html>
