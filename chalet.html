@@ -294,6 +294,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-strip figure:nth-child(2){height:clamp(300px,34vw,450px)}
 .x-strip figure:nth-child(3){transform:rotate(2deg) translateY(10px)}
 .x-strip figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:10px;padding:7px 12px 5px;font:400 16px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;transform:rotate(var(--r))}
+.x-strip figure:nth-child(1) figcaption{bottom:36px}
 @media(max-width:760px){.x-strip{grid-template-columns:1fr 1fr}.x-strip figure:nth-child(2){grid-column:1/-1;order:-1}.x-strip figure{transform:none!important}}
 /* prochain événement */
 .x-next{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(38,34,31,.06)}
@@ -484,7 +485,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     <div class="pic">
       <img src="ch-feu.jpg" alt="Des chaises autour du foyer extérieur, devant la forêt">
       <span class="x-tag" style="--r:4deg">Spa · feu de camp · forêt</span>
-      <span class="x-pill"><img src="marie.jpg" alt=""><img src="marine.jpg" alt="">Avec Marie et Marine</span>
+      <span class="x-pill"><img src="marine.jpg" alt=""><img src="marie.jpg" alt="">Avec Marine et Marie</span>
     </div>
   </div>
 </section>
@@ -493,7 +494,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
   <div class="wrap x-split">
     <div>
       <div class="eyebrow">Tes deux accompagnatrices</div>
-      <h2>Une coach sportive,<br><em>une prof de yoga.</em></h2>
+      <h2>Une prof de yoga,<br><em>une coach sportive.</em></h2>
       <p class="muted">Deux Françaises installées au Québec, passionnées par le mouvement, le bien-être et le partage. On a imaginé cette fin de semaine pour créer des liens, avec des activités qui font du bien.</p>
       <p class="x-quote">Sportive ou pas du tout, seule ou entre amies : tu as ta place.</p>
       <a class="x-link" href="#duo">Faire connaissance</a>
@@ -540,16 +541,6 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     <div class="x-duo">
       <div class="x-split x-p rev">
         <div>
-          <h3>Marie</h3>
-          <span class="rl" style="background:var(--c1);color:#fff">Coach sportive &amp; naturopathe</span>
-          <p>Globe-trotteuse, Marie a vécu en Australie et en Nouvelle-Zélande avant de poser ses valises à Montréal. Elle accompagne les femmes à remettre du mouvement dans leur vie, avec le sport, les habitudes et l'alimentation.</p>
-          <p>Au chalet, elle te fait bouger pour le plaisir : jeux, danse, cardio et mouvements au sol, en duo et en groupe. Et des moments de journaling pour noter ce qui te fait du bien.</p>
-          <ul class="x-chk"><li>Personal Trainer, diplômée Ataraxia</li><li>Naturopathe, Spirivie 200 h</li><li>Formée au massage thaï</li></ul>
-        </div>
-        <div class="x-ph"><img src="marie.jpg" alt="Marie, souriante, fait un biceps dans un parc"></div>
-      </div>
-      <div class="x-split x-p">
-        <div>
           <h3>Marine</h3>
           <span class="rl" style="background:var(--c2)">Prof de yoga &amp; yogathérapeute</span>
           <p>Installée à Verdun depuis 5 ans, Marine enseigne le yoga en entreprise, en studio et dans des cours communautaires. Elle aime les pratiques très douces, accessibles à toutes.</p>
@@ -557,6 +548,16 @@ h2{font-size:clamp(32px,3.8vw,48px)}
           <ul class="x-chk"><li>Prof de yoga certifiée, 500 h</li><li>Yogathérapie, 250 h</li></ul>
         </div>
         <div class="x-ph"><img src="marine.jpg" alt="Marine en méditation dans un parc"></div>
+      </div>
+      <div class="x-split x-p">
+        <div>
+          <h3>Marie</h3>
+          <span class="rl" style="background:var(--c1);color:#fff">Coach sportive &amp; naturopathe</span>
+          <p>Globe-trotteuse, Marie a vécu en Australie et en Nouvelle-Zélande avant de poser ses valises à Montréal. Elle accompagne les femmes à remettre du mouvement dans leur vie, avec le sport, les habitudes et l'alimentation.</p>
+          <p>Au chalet, elle te fait bouger pour le plaisir : jeux, danse, cardio et mouvements au sol, en duo et en groupe. Et des moments de journaling pour noter ce qui te fait du bien.</p>
+          <ul class="x-chk"><li>Personal Trainer, diplômée Ataraxia</li><li>Naturopathe, Spirivie 200 h</li><li>Formée au massage thaï</li></ul>
+        </div>
+        <div class="x-ph"><img src="marie.jpg" alt="Marie, souriante, fait un biceps dans un parc"></div>
       </div>
     </div>
   </div>
@@ -576,7 +577,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     <div>
       <div class="eyebrow">Réserver</div>
       <h2>Ta place <em>au chalet</em></h2>
-      <p class="muted">Deux nuits, tous les repas végétariens maison et toutes les activités avec Marie et Marine. Seulement 9 places, pour rester entre nous.</p>
+      <p class="muted">Deux nuits, tous les repas végétariens maison et toutes les activités avec Marine et Marie. Seulement 9 places, pour rester entre nous.</p>
       <ul class="x-chk"><li>2 nuits au chalet</li><li>Tous les repas, végétariens et maison</li><li>Toutes les activités</li><li>Le spa, à volonté</li></ul>
     </div>
     <div>
