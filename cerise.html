@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Cerise · Maquette</title>
 <meta name="claude:search" content="Maquette de la page « La Cerise » : présentation de Marie, son histoire, ses petites manies, ses voyages et ses formations.">
@@ -227,6 +227,9 @@ footer{background:var(--ink);color:#e8e3de;padding:40px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
 footer a{text-decoration:none}
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer .ft-q{width:100%;margin:0 0 8px;font:800 clamp(24px,2.6vw,32px)/1.2 "Playfair Display",serif;color:#fff}
+footer .ft-q em{font-style:italic;color:var(--peach)}
+
 
 /* ===== page La Cerise ===== */
 .eyebrow::before{display:none}
@@ -313,6 +316,12 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
 .menu a.m3{background:#ecc9d8;--r:-2deg}.menu a.m3:hover{background:#ecc9d8}
 .menu a.mt[aria-current]{outline:2px solid var(--ink);outline-offset:3px}
 @media(max-width:900px){.menu.sub{height:62px;gap:10px;align-items:center}.menu.sub a.mt{border-radius:10px;padding:6px 12px 5px}.menu.sub a.mt b{font-size:18px}.menu.sub a.mt small{font-size:9px}}
+
+/* cta header */
+.hd-cta{display:inline-flex;align-items:center;gap:8px;font:400 20px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:8px 2px;border-bottom:2px solid transparent;transition:border-color .2s,gap .2s;white-space:nowrap}
+.hd-cta::after{content:"→";font-family:"Open Sans",sans-serif;font-size:18px}
+.hd-cta:hover{gap:12px;border-bottom-color:var(--coral)}
+@media(max-width:560px){.hd-cta{font-size:17px}}
 </style>
 </head>
 <body>
@@ -326,7 +335,7 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
     </nav>
     <div class="hdR">
       <a class="ig" href="https://www.instagram.com/laceriseenplus" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-      <a class="btn coral" href="#contact">On en parle ?</a>
+      <a class="hd-cta" href="#contact">On en parle ?</a>
     </div>
   </div>
   <nav class="menu sub" aria-label="Menu principal (mobile)">
@@ -430,8 +439,9 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
+    <p class="ft-q">Si ça te rend heureuse,<br><em>alors ça en vaut la peine.</em></p>
     <span>© 2026 La Cerise en Plus · Verdun, Montréal</span>
-    <nav aria-label="Pied de page"><a href="coaching.html">Coaching 1-1</a><a href="collectifs.html">Collectifs</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="index.html#journal">Journal</a></nav>
+    <nav aria-label="Pied de page"><a href="coaching.html">Coaching 1-1</a><a href="collectifs.html">Collectifs</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="journal.html">Journal</a></nav>
   </div>
 </footer>
 <script>

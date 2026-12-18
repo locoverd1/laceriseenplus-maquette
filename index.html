@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maquette page d'accueil</title>
-<meta name="claude:search" content="Maquette de page d'accueil pour une coach sportive et naturopathe à Verdun. Ouverture avec photo en forme organique et grand titre serif, trois offres en cartes photo, mini-quiz ludique, encart chalet d'hiver, avis clients, présentation, réseau de praticiennes et contact. Couleurs corail, lilas et pêche, polices Playfair Display, Bebas Neue et Open Sans.">
+<meta name="claude:search" content="Maquette de page d'accueil pour une coach sportive et naturopathe à Verdun. Ouverture avec photo en forme organique et grand titre serif, trois offres en cartes photo, mini-quiz ludique, encart chalet d'hiver, présentation, réseau de praticiennes et contact. Couleurs corail, lilas et pêche, polices Playfair Display, Bebas Neue et Open Sans.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,900&display=swap" rel="stylesheet">
 <style>
@@ -165,7 +165,9 @@ main>section:first-child{margin-top:calc(-1 * var(--hh,78px));padding-top:calc(v
 .avis .head h2{margin:0}
 .score{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:10px 18px;font-size:14px;text-decoration:none}
 .score .st{color:var(--orange);letter-spacing:2px}
-.masonry{columns:3 300px;column-gap:20px}
+.masonry{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.masonry .rv{margin:0}
+@media(max-width:900px){.masonry{grid-template-columns:1fr}}
 .rv{break-inside:avoid;background:var(--bg);border-radius:24px;padding:26px 26px 22px;margin:0 0 20px;border:0;box-shadow:none}
 .rv .st{color:var(--orange);letter-spacing:2px;font-size:15px}
 .rv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.6}
@@ -227,6 +229,9 @@ footer{background:var(--ink);color:#e8e3de;padding:40px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
 footer a{text-decoration:none}
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer .ft-q{width:100%;margin:0 0 8px;font:800 clamp(24px,2.6vw,32px)/1.2 "Playfair Display",serif;color:#fff}
+footer .ft-q em{font-style:italic;color:var(--peach)}
+
 
 /* menu Bouger Explorer S'amuser */
 .menu{gap:14px}
@@ -239,6 +244,12 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
 .menu a.m3{background:#ecc9d8;--r:-2deg}.menu a.m3:hover{background:#ecc9d8}
 .menu a.mt[aria-current]{outline:2px solid var(--ink);outline-offset:3px}
 @media(max-width:900px){.menu.sub{height:62px;gap:10px;align-items:center}.menu.sub a.mt{border-radius:10px;padding:6px 12px 5px}.menu.sub a.mt b{font-size:18px}.menu.sub a.mt small{font-size:9px}}
+
+/* cta header */
+.hd-cta{display:inline-flex;align-items:center;gap:8px;font:400 20px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:8px 2px;border-bottom:2px solid transparent;transition:border-color .2s,gap .2s;white-space:nowrap}
+.hd-cta::after{content:"→";font-family:"Open Sans",sans-serif;font-size:18px}
+.hd-cta:hover{gap:12px;border-bottom-color:var(--coral)}
+@media(max-width:560px){.hd-cta{font-size:17px}}
 </style>
 </head>
 <body>
@@ -253,7 +264,7 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
     </nav>
     <div class="hdR">
       <a class="ig" href="https://www.instagram.com/laceriseenplus" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-      <a class="btn coral" href="#contact">On en parle ?</a>
+      <a class="hd-cta" href="#contact">On en parle ?</a>
     </div>
   </div>
   <nav class="menu sub" aria-label="Menu principal (mobile)">
@@ -276,7 +287,6 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
         <a class="btn coral arr" href="#contact">Réserver mon appel découverte</a>
         <a class="btn" href="#offres">Découvrir mon approche</a>
       </div>
-      <div class="trust"><span class="st" aria-hidden="true">★★★★★</span><span><b>Excellent</b> sur Google · 10 avis</span></div>
     </div>
     <div class="visual">
       <div class="arch"><img src="hero.jpg" alt="Deux femmes se tapent dans la main dans un parc"></div>
@@ -380,17 +390,6 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="avis">
-  <div class="wrap">
-    <div class="head">
-      <h2>Ce que vous <em>partagez</em></h2>
-      <a class="score" href="#"><span class="st" aria-hidden="true">★★★★★</span><b>Excellent</b> · 10 avis Google</a>
-    </div>
-    <div class="masonry" id="avis"></div>
-    <p class="note">Emplacements à remplir : envoie-moi 5 ou 6 de tes avis Google préférés (texte + prénom) et je les place ici.</p>
-  </div>
-</section>
-
 <section class="reseau">
   <div class="wrap">
     <div class="head">
@@ -409,14 +408,13 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
   <div class="wrap">
     <div class="head">
       <h2 style="margin:0">À lire <em>en ce moment</em></h2>
-      <a class="btn arr" href="#">Tous les articles</a>
+      <a class="btn arr" href="journal.html">Tous les articles</a>
     </div>
     <div class="posts">
-      <a class="post" href="https://laceriseenplus.com/plaisir-quotidien/"><div class="im"><img src="collectif.jpg" alt="" loading="lazy"></div><div class="tx"><b>Bordel, que c'est bon de s'amuser !</b><span>Lire l'article →</span></div></a>
-      <a class="post" href="https://laceriseenplus.com/camp-retraite-sejour-bien-etre/"><div class="im"><img src="tapis.jpg" alt="" loading="lazy"></div><div class="tx"><b>Camp, retraite, séjour bien-être : quelle différence ?</b><span>Lire l'article →</span></div></a>
-      <a class="post" href="https://laceriseenplus.com/coach-sportif/"><div class="im"><img src="un-a-un.jpg" alt="" loading="lazy"></div><div class="tx"><b>Pourquoi je ne veux pas seulement être ta coach sportive</b><span>Lire l'article →</span></div></a>
+      <a class="post" href="article-formation-coach-sportif-montreal.html"><div class="im"><img src="j-formation-coach-sportif-montreal.jpg" alt="" loading="lazy"></div><div class="tx"><b>De la passion du sport à la formation de coach sportif</b><span>Lire l'article →</span></div></a>
+      <a class="post" href="article-plaisir-quotidien.html"><div class="im"><img src="j-plaisir-quotidien.jpg" alt="" loading="lazy"></div><div class="tx"><b>Bordel, que c'est bon de s'amuser !</b><span>Lire l'article →</span></div></a>
+      <a class="post" href="article-camp-retraite-sejour-bien-etre.html"><div class="im"><img src="j-camp-retraite-sejour-bien-etre.jpg" alt="" loading="lazy"></div><div class="tx"><b>Camp, retraite, séjour bien-être : quelle différence ?</b><span>Lire l'article →</span></div></a>
     </div>
-    <p class="note" style="margin-top:18px">Photos provisoires : dans le vrai site, chaque article aura sa propre photo.</p>
   </div>
 </section>
 
@@ -441,8 +439,9 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
+    <p class="ft-q">Si ça te rend heureuse,<br><em>alors ça en vaut la peine.</em></p>
     <span>© 2026 La Cerise en Plus · Verdun, Montréal</span>
-    <nav aria-label="Pied de page"><a href="coaching.html">Coaching 1-1</a><a href="collectifs.html">Collectifs</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="#journal">Journal</a></nav>
+    <nav aria-label="Pied de page"><a href="coaching.html">Coaching 1-1</a><a href="collectifs.html">Collectifs</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="journal.html">Journal</a></nav>
   </div>
 </footer>
 
@@ -458,9 +457,7 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
     }, 2200);
   }
 
-  const cols = ["var(--coral)", "var(--orange)", "#d98fb0", "var(--peach)", "var(--lilac)", "var(--coral)"];
-  document.getElementById("avis").innerHTML = cols.map((c, i) =>
-    `<figure class="rv ph" style="--c:${c}"><div class="st" aria-hidden="true">★★★★★</div><blockquote>Ton avis Google n°${i + 1} ici${i % 2 ? ", un plus long, pour voir comment les cartes s'empilent joliment en colonnes, comme chez Marine." : "."}</blockquote><figcaption>Prénom · Avis Google</figcaption></figure>`).join("");
+  const esc = t => t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 
   const Q = [
     ["Un dimanche idéal, tu le passes…", [["🛋️","À ma façon, avec un plan rien que pour moi","a"],["🤸‍♀️","À bouger en gang, ça me motive","b"],["🏕️","Loin de la ville, avec de nouvelles copines","c"]]],
@@ -468,8 +465,8 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
     ["Ton rapport au sport, en un mot ?", [["🌱","Je (re)commence","a"],["🎉","Si c'est fun, je suis là","b"],["🧘‍♀️","J'ai surtout besoin de ralentir","c"]]]
   ];
   const R = {
-    a: ["🍒","Coaching 1-1","Ta cerise, c'est un plan rien qu'à toi","12 semaines à ton rythme : programme sportif, habitudes, alimentation et mindset, avec moi à tes côtés.","Découvrir le coaching","#offres"],
-    b: ["⚡","Collectifs","Ta cerise, c'est l'énergie du groupe","Des séances qui défoulent, du team building et des ateliers Lunch & Talk. Parles-en à ton équipe !","Voir les formules","#offres"],
+    a: ["🍒","Coaching 1-1","Ta cerise, c'est un plan rien qu'à toi","12 semaines à ton rythme : programme sportif, habitudes, alimentation et mindset, avec moi à tes côtés.","Découvrir le coaching","coaching.html"],
+    b: ["⚡","Collectifs","Ta cerise, c'est l'énergie du groupe","Des séances qui défoulent, du team building et des ateliers Lunch & Talk. Parles-en à ton équipe !","Voir les formules","collectifs.html"],
     c: ["🏕️","Événements","Ta cerise, c'est la bulle entre filles","Le chalet en Estrie du 19 au 21 mars, et plus de 120 filles de Verdun pour bouger et papoter.","Voir le chalet","#chalet"]
   };
   const box = document.getElementById("qz");
