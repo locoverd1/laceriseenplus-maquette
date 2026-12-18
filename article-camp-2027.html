@@ -229,6 +229,11 @@ footer a{text-decoration:none}
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer .ft-q{width:100%;margin:0 0 8px;font:800 clamp(24px,2.6vw,32px)/1.2 "Playfair Display",serif;color:#fff}
 footer .ft-q em{font-style:italic;color:var(--peach)}
+footer .ft-soc{width:100%;display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+footer .ft-soc a{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;color:#fff;transition:background .2s,border-color .2s}
+footer .ft-soc a:hover{background:var(--coral);border-color:var(--coral)}
+.cbox .c-img{margin:0;position:relative;justify-self:center;width:100%;max-width:360px}
+.cbox .c-img img{display:block;width:100%;mix-blend-mode:multiply}
 
 /* ===== page La Cerise ===== */
 .eyebrow::before{display:none}
@@ -294,6 +299,8 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-strip figure:nth-child(2){height:clamp(300px,34vw,450px)}
 .x-strip figure:nth-child(3){transform:rotate(2deg) translateY(10px)}
 .x-strip figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:10px;padding:7px 12px 5px;font:400 16px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;transform:rotate(var(--r))}
+.x-strip figure:nth-child(1) figcaption{bottom:26px}
+.x-strip figure:nth-child(3) figcaption{bottom:18px}
 @media(max-width:760px){.x-strip{grid-template-columns:1fr 1fr}.x-strip figure:nth-child(2){grid-column:1/-1;order:-1}.x-strip figure{transform:none!important}}
 /* prochain événement */
 .x-next{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(38,34,31,.06)}
@@ -626,6 +633,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 <footer>
   <div class="wrap">
     <p class="ft-q">Si ça te rend heureuse,<br><em>alors ça en vaut la peine.</em></p>
+    <div class="ft-soc"><a href="mailto:marie@laceriseenplus.com">marie@laceriseenplus.com</a><a href="https://www.instagram.com/laceriseenplus" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@laceriseenplus" target="_blank" rel="noopener">YouTube</a></div>
     <span>© 2026 La Cerise en Plus · Verdun, Montréal</span>
     <nav aria-label="Pied de page"><a href="coaching.html">Cours en 1-1</a><a href="collectifs.html">En entreprise</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="journal.html">Journal</a></nav>
   </div>

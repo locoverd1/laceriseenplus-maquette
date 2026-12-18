@@ -231,6 +231,11 @@ footer a{text-decoration:none}
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer .ft-q{width:100%;margin:0 0 8px;font:800 clamp(24px,2.6vw,32px)/1.2 "Playfair Display",serif;color:#fff}
 footer .ft-q em{font-style:italic;color:var(--peach)}
+footer .ft-soc{width:100%;display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+footer .ft-soc a{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;color:#fff;transition:background .2s,border-color .2s}
+footer .ft-soc a:hover{background:var(--coral);border-color:var(--coral)}
+.cbox .c-img{margin:0;position:relative;justify-self:center;width:100%;max-width:360px}
+.cbox .c-img img{display:block;width:100%;mix-blend-mode:multiply}
 
 
 /* menu Bouger Explorer S'amuser */
@@ -252,13 +257,6 @@ footer .ft-q em{font-style:italic;color:var(--peach)}
 @media(max-width:560px){.hd-cta{font-size:17px}}
 .btn.orange{background:#e9822f;border-color:#e9822f;color:#fff}
 .btn.orange:hover{background:#d9721f;border-color:#d9721f}
-
-.mani .gv{position:relative;margin:0}
-.mani .gv img{display:block;width:100%;max-width:520px;mix-blend-mode:multiply}
-.mani .gv .chips{position:absolute;left:-6px;bottom:6%;padding:0}
-.mani .gv .chips span{font-size:clamp(22px,2.4vw,30px);padding:8px 20px 11px;border-radius:18px}
-.mani .gv .chips span:nth-child(2){margin-left:30px}.mani .gv .chips span:nth-child(3){margin-left:12px}
-@media(max-width:860px){.mani .gv{max-width:420px;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -347,7 +345,7 @@ footer .ft-q em{font-style:italic;color:var(--peach)}
 <section class="mani">
   <div class="blob" style="width:380px;height:380px;background:#f9b98a;right:-80px;top:20px"></div>
   <div class="wrap">
-    <figure class="gv"><img src="giveaway.jpg" alt="Marie saute pour attraper un ballon, devant des mots en contour"><div class="chips" aria-label="Bouger, explorer, s'amuser"><span>Bouger</span><span>Explorer</span><span>S'amuser</span></div></figure>
+    <div class="chips" aria-label="Bouger, explorer, s'amuser"><span>Bouger</span><span>Explorer</span><span>S'amuser</span></div>
     <div>
       <p class="big"><strong>Le mouvement n'est pas une question de performance ou d'apparence.</strong>C'est parfois ce qui remet les choses en place quand tout devient flou : respirer un peu mieux, clarifier ce qu'on ressent, revenir dans son corps quand la tête est trop pleine.</p>
       <div class="sign">Pas un équilibre parfait. Le tien.</div>
@@ -435,11 +433,7 @@ footer .ft-q em{font-style:italic;color:var(--peach)}
         <p>Pour toi, pour ton équipe ou pour un événement : écris-moi, ou réserve ton appel découverte gratuit.</p>
         <a class="btn dark arr" href="appel.html">Réserver mon appel</a>
       </div>
-      <ul style="position:relative">
-        <li><a href="mailto:marie@laceriseenplus.com"><i>@</i>marie@laceriseenplus.com</a></li>
-        <li><a href="https://www.instagram.com/laceriseenplus"><i>IG</i>@laceriseenplus</a></li>
-        <li><a href="https://www.youtube.com/@laceriseenplus"><i>▶</i>YouTube</a></li>
-      </ul>
+      <figure class="c-img"><img src="contact-saut.jpg" alt="Marie saute pour attraper un ballon"></figure>
     </div>
   </div>
 </section>
@@ -448,6 +442,7 @@ footer .ft-q em{font-style:italic;color:var(--peach)}
 <footer>
   <div class="wrap">
     <p class="ft-q">Si ça te rend heureuse,<br><em>alors ça en vaut la peine.</em></p>
+    <div class="ft-soc"><a href="mailto:marie@laceriseenplus.com">marie@laceriseenplus.com</a><a href="https://www.instagram.com/laceriseenplus" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@laceriseenplus" target="_blank" rel="noopener">YouTube</a></div>
     <span>© 2026 La Cerise en Plus · Verdun, Montréal</span>
     <nav aria-label="Pied de page"><a href="coaching.html">Cours en 1-1</a><a href="collectifs.html">En entreprise</a><a href="evenements.html">Événements</a><a href="cerise.html">La Cerise</a><a href="journal.html">Journal</a></nav>
   </div>
