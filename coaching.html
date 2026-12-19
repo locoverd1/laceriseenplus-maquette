@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-<meta name="robots" content="noindex, nofollow">
+<head><meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cours en 1-1 · Maquette</title>
@@ -488,10 +487,23 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 @media(max-width:760px){.x-fmt{grid-template-columns:1fr}}
 .x-stack{display:flex;flex-direction:column;align-items:flex-start;gap:8px;position:absolute;left:-22px;bottom:34px;z-index:2}
 .x-stack .x-tag{position:static!important;font:400 24px/1 "Bebas Neue",sans-serif;letter-spacing:.08em;padding:10px 22px 8px}
+.x-why{overflow:hidden}
+.x-why .cards{display:grid;gap:14px;margin:26px 0 24px}
+.x-why .cd{border-radius:22px;padding:20px 24px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start}
+.x-why .cd .n{grid-row:span 2;font:400 34px/1 "Bebas Neue",sans-serif;letter-spacing:.04em}
+.x-why .cd b{font:800 21px/1.25 "Playfair Display",serif}
+.x-why .cd span{font-size:15px;line-height:1.55}
+.x-why .cd.t1{background:var(--c1);color:#fff;transform:rotate(-1deg)}
+.x-why .cd.t2{background:var(--c3);transform:rotate(.8deg)}
+.x-why .cd.t3{background:var(--c2);transform:rotate(-.6deg)}
+.x-why .x-res{font-weight:700;font-size:15px;margin:0 0 12px}
+.x-why .x-traits{margin:0}
+.x-why .x-traits .x-tag{font-size:14px;background:#fff;color:var(--ink);border:1.5px solid var(--c1);box-shadow:none}
+.x-why .x-ph .fr{position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:var(--c3);transform:rotate(3deg)}
 </style>
-<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png?v=2">
-<link rel="icon" type="image/png" sizes="512x512" href="favicon.png?v=2">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <header>
@@ -531,6 +543,24 @@ h2{font-size:clamp(32px,3.8vw,48px)}
       <span class="x-tag" style="--r:4deg">Verdun ou à distance</span>
       <span class="x-pill"><img src="marie.jpg" alt="">Avec Marie, coach &amp; naturopathe</span>
     </div>
+  </div>
+</section>
+
+<section class="x-why" style="background:#fff">
+  <div class="wrap x-split rev">
+    <div>
+      <div class="eyebrow">Pourquoi moi ?</div>
+      <h2>Une seule personne <em>pour tout ton équilibre.</em></h2>
+      <p class="muted">Je suis coach sportive et naturopathe. Concrètement, pour toi, ça change trois choses :</p>
+      <div class="cards">
+        <div class="cd t1"><span class="n">01</span><b>Le corps en entier</b><span>Mouvement, assiette, sommeil, énergie : on regarde tout ensemble, au même endroit.</span></div>
+        <div class="cd t2"><span class="n">02</span><b>Ta vraie vie, pas une vie idéale</b><span>On part de ton agenda et de ton énergie du moment. Pas de régime, pas de programme impossible.</span></div>
+        <div class="cd t3"><span class="n">03</span><b>Quelqu'un à tes côtés</b><span>Un suivi entre les séances, des ajustements, et quelqu'un qui célèbre chaque petite victoire.</span></div>
+      </div>
+      <p class="x-res">Ce que tu en retires :</p>
+      <div class="x-traits"><span class="x-tag" style="--r:-2deg">Plus d'énergie</span><span class="x-tag" style="--r:1.5deg">Une routine qui tient</span><span class="x-tag" style="--r:-1deg">Confiance en ton corps</span><span class="x-tag" style="--r:2deg">Mieux manger, sans te priver</span></div>
+    </div>
+    <div class="x-ph"><div class="fr"></div><span class="x-tag" style="background:var(--c1);--r:-4deg;left:-14px;top:30px">Coach sportive + naturopathe</span><img src="coaching-cafe.jpg" alt="Marie au café, un bol de fruits colorés servi à sa table"></div>
   </div>
 </section>
 
