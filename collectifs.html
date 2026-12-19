@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>En entreprise · Maquette</title>
-<meta name="claude:search" content="Maquette de la page En entreprise : cours en groupe à Verdun et interventions en entreprise (team building, Bouger, Lunch & Talk).">
+<meta name="claude:search" content="Maquette de la page En entreprise : cours en groupe à Verdun et deux formules, cours de groupe ou atelier interactif.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
 <style>
@@ -500,6 +500,14 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-why .x-traits{margin:0}
 .x-why .x-traits .x-tag{font-size:14px;background:#fff;color:var(--ink);border:1.5px solid var(--c1);box-shadow:none}
 .x-why .x-ph .fr{position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:var(--c3);transform:rotate(3deg)}
+.x-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.x-two .x-o{padding:40px 38px 36px}
+.x-two .x-o h3{font-size:34px}
+.x-two .x-o p{font-size:16px;margin:0 0 22px}
+.x-two .x-o.t1{transform:rotate(-1deg)}.x-two .x-o.t2{transform:rotate(1deg)}
+.x-two .steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.x-two .steps span{background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
+@media(max-width:860px){.x-two{grid-template-columns:1fr}.x-two .x-o{transform:none!important}}
 </style>
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="512x512" href="favicon.png?v=2">
@@ -534,8 +542,8 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     <div>
       <div class="eyebrow">En entreprise · Aussi écoles et associations</div>
       <h1 class="sm">Et si on bougeait<br><em>un peu ensemble ?</em></h1>
-      <p class="x-lead">Je viens chez vous avec deux types d'interventions : des cours collectifs pour bouger, ou des ateliers et conférences sur la nutrition, le mouvement et l'équilibre de vie.</p>
-      <div class="x-row"><a class="btn coral arr" href="#cours">Les cours collectifs</a><a class="btn" href="#ateliers">Ateliers &amp; conférences</a></div>
+      <p class="x-lead">Je viens chez vous avec deux formules : un cours de groupe pour bouger ensemble, ou un atelier interactif pour parler nutrition, mouvement ou équilibre de vie.</p>
+      <div class="x-row"><a class="btn coral arr" href="#cours">Les cours de groupe</a><a class="btn" href="#ateliers">Les ateliers</a></div>
     </div>
     <div class="pic">
       <img src="hero.jpg" alt="Deux femmes se tapent dans la main dans un parc">
@@ -549,7 +557,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     <div class="x-year" style="margin:0;padding:0;border:0">
       <div><div class="eyebrow">Pour qui ?</div><h3>Tous les groupes qui ont envie de prendre soin d'eux.</h3></div>
       <div class="x-acts" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-        <div class="x-act"><div class="ic i1" style="--r:-5deg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><b>Entreprises</b><span>Team building, pause active, semaine bien-être, Lunch &amp; Talk.</span></div>
+        <div class="x-act"><div class="ic i1" style="--r:-5deg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><b>Entreprises</b><span>Team building, pause active, atelier du midi, semaine bien-être.</span></div>
         <div class="x-act"><div class="ic i3" style="--r:4deg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><b>Écoles</b><span>Pour les élèves ou pour l'équipe : bouger et mieux comprendre son corps.</span></div>
         <div class="x-act"><div class="ic i2" style="--r:-3deg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/><path d="M21 21v-2a4 4 0 0 0-3-3.9"/></svg></div><b>Associations</b><span>Des séances et des ateliers accessibles, adaptés à votre public.</span></div>
       </div>
@@ -559,38 +567,33 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 
 <section id="cours" style="background:var(--bg)">
   <div class="wrap">
-    <div class="x-split" style="align-items:end">
-      <div><div class="eyebrow">Option 1 · Bouger</div><h2>Des cours collectifs,<br><em>chez vous.</em></h2></div>
-      <div><p class="muted">Des séances au poids du corps, sans matériel, dans vos locaux ou dehors. Tous les niveaux sont bienvenus : on bouge, on se défoule et on repart avec le sourire.</p></div>
+    <div style="text-align:center;max-width:720px;margin:0 auto 44px">
+      <div class="eyebrow">Deux formules, au choix</div>
+      <h2>On bouge, <em>ou on en parle.</em></h2>
+      <p class="muted">Selon vos envies, je propose soit un cours de groupe, soit un atelier. Le reste, on le construit ensemble après un premier échange.</p>
     </div>
-    <div class="x-offer" style="grid-template-columns:repeat(2,minmax(0,1fr))">
-      <div class="x-o t1"><span class="k">Team building</span><h3>On joue collectif !</h3><p>Un atelier ludique pour apprendre à se connaître, renforcer la cohésion et partager un bon moment.</p><ul><li>Jeux collectifs et petits défis</li><li>Exercices en duo ou en équipe</li><li>Coordination, équilibre et coopération</li></ul><div class="min"><b>60</b><small>minutes</small></div></div>
-      <div class="x-o t2"><span class="k">Cours collectif</span><h3>On bouge ensemble !</h3><p>Une séance ponctuelle ou régulière pour se remettre en mouvement et retrouver de l'énergie.</p><ul><li>Renforcement au poids du corps</li><li>Cardio et petits circuits</li><li>Mobilité, coordination et équilibre</li></ul><div class="min"><b>45</b><small>minutes</small></div></div>
+    <div class="x-two">
+      <div class="x-o t1">
+        <span class="k">Formule 1</span><h3>Le cours de groupe</h3>
+        <p>Une vraie séance sportive, pour se défouler et repartir plein d'énergie. Version classique, ou version jeux et défis pour un team building.</p>
+        <div class="steps"><span>Sans matériel</span><span>Tous niveaux</span><span>Dedans ou dehors</span><span>Ponctuel ou chaque semaine</span></div>
+      </div>
+      <div class="x-o t2" id="ateliers">
+        <span class="k">Formule 2</span><h3>L'atelier</h3>
+        <p>Un moment interactif autour d'un sujet qui vous parle : on comprend, on échange et chacun repart avec des idées concrètes.</p>
+        <div class="steps"><span>Un sujet</span><span>On en parle</span><span>Des exemples concrets</span><span>Des petits quiz &amp; jeux</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="ateliers" style="background:#fff">
+<section style="background:#fff">
   <div class="wrap">
     <div class="x-split" style="align-items:end">
-      <div><div class="eyebrow">Option 2 · Explorer</div><h2>Ateliers &amp;<br><em>conférences.</em></h2></div>
-      <div><p class="muted">Des moments pour comprendre, échanger et repartir avec des idées concrètes, avec une approche inspirée de la naturopathie. En format Lunch &amp; Talk, atelier participatif ou conférence.</p></div>
+      <div><div class="eyebrow">Les sujets d'atelier</div><h2>Un thème,<br><em>plein d'idées concrètes.</em></h2></div>
+      <div><p class="muted">Avec une approche inspirée de la naturopathie. Quelques exemples, à adapter à votre groupe :</p></div>
     </div>
     <div class="x-year c3" style="margin-top:44px"><div class="x-acts"><div class="x-act"><div class="ic i1" style="--r:-5deg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div><b>Mieux manger, simplement</b><span>Sans régime et sans se compliquer la vie.</span></div><div class="x-act"><div class="ic i3" style="--r:4deg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.2-8.6"/><path d="M21 3v6h-6"/></svg></div><b>Sommeil &amp; récupération</b><span>Comprendre son sommeil pour mieux récupérer.</span></div><div class="x-act"><div class="ic i2" style="--r:-3deg"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><b>Le mouvement au quotidien</b><span>Bouger plus, même avec une journée assise.</span></div><div class="x-act"><div class="ic i1" style="--r:5deg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/><path d="M9 21h6"/></svg></div><b>Énergie &amp; motivation</b><span>Retrouver de l'élan au quotidien.</span></div><div class="x-act"><div class="ic i3" style="--r:-4deg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><b>Équilibre de vie</b><span>Prendre soin de soi quand tout va vite.</span></div><div class="x-act"><div class="ic i2" style="--r:3deg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><b>Habitudes qui durent</b><span>Des petits pas concrets, plutôt que tout changer.</span></div></div></div>
-    <div class="x-info" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px">
-      <div style="background:var(--bg)"><b>Lunch &amp; Talk · 60 min</b><p>Pendant la pause du midi, on échange autour d'un thème.</p></div>
-      <div style="background:var(--bg)"><b>Atelier participatif · 60 à 90 min</b><p>On comprend les bases, puis on passe à la pratique.</p></div>
-      <div style="background:var(--bg)"><b>Conférence · sur mesure</b><p>Pour un événement, une semaine santé ou un grand groupe.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="prog" style="background:var(--bg)">
-  <div class="wrap in">
-    <div class="eyebrow">Le déroulé</div>
-    <h2>Chaque format, <em>minute par minute.</em></h2>
-    <p class="muted" style="margin-bottom:28px">Des repères, qui s'ajustent à votre groupe.</p>
-    <details open><summary><span><b>Team building</b><small>Créer des souvenirs communs</small></span></summary><div class="x-fmt"><ol class="tl"><li><time>5 min</time><div><b>Accueil et échauffement en équipe</b></div></li><li><time>15 min</time><div><b>Jeux et défis en duo</b></div></li><li><time>15 min</time><div><b>Challenges collectifs et coopération</b></div></li><li><time>10 min</time><div><b>Défi final en équipe</b></div></li><li><time>5 min</time><div><b>Retour au calme et conclusion</b></div></li></ol><div class="x-info"><div><b>Pour</b><p>Journées d'équipe, intégration de nouveaux collègues, événements internes.</p></div><div><b>Lieu</b><p>Dans vos locaux (salle dégagée) ou dehors, dans un parc.</p></div><div><b>Durée</b><p>60 à 90 minutes</p></div></div></div></details><details><summary><span><b>Cours collectif</b><small>Se défouler et repartir avec le sourire</small></span></summary><div class="x-fmt"><ol class="tl"><li><time>5 min</time><div><b>Accueil et échauffement</b></div></li><li><time>25 min</time><div><b>Circuit training : renfo, cardio et coordination, en équipe</b></div></li><li><time>10 min</time><div><b>Mobilité, pour relâcher les tensions</b></div></li><li><time>5 min</time><div><b>Retour au calme, dans la bonne humeur</b></div></li></ol><div class="x-info"><div><b>Public</b><p>Tous les niveaux. Les propositions s'ajustent au groupe.</p></div><div><b>Lieu</b><p>Dans vos locaux, avec un espace adapté.</p></div><div><b>Fréquence</b><p>Ponctuel ou en sessions régulières.</p></div></div></div></details><details><summary><span><b>Atelier · Lunch & Talk</b><small>Repartir avec des idées concrètes</small></span></summary><div class="x-fmt"><ol class="tl"><li><time>10 min</time><div><b>Introduction et échanges</b></div></li><li><time>15 min</time><div><b>Comprendre les bases</b></div></li><li><time>20 min</time><div><b>Réflexion et mise en pratique</b></div></li><li><time>10 min</time><div><b>Passer à l&#x27;action</b></div></li><li><time>5 min</time><div><b>Conclusion et questions</b></div></li></ol><div class="x-info"><div><b>Public</b><p>Tous les profils. Les propositions s'ajustent au groupe.</p></div><div><b>Lieu</b><p>Dans vos locaux.</p></div><div><b>Fréquence</b><p>Ponctuel ou rendez-vous régulier.</p></div></div></div></details>
   </div>
 </section>
 
@@ -603,7 +606,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     </div>
   </div>
 </section>
-<section style="background:#fff"><div class="wrap x-faq"><div><div class="eyebrow">FAQ</div><h2>Tes <em>questions</em></h2><p class="muted">Une autre question ? <a class="x-link" href="mailto:mcerisel8@gmail.com">Écris-moi</a></p></div><div><details><summary>Faut-il du matériel ?</summary><p>Non. Les cours se font au poids du corps, dans une salle dégagée ou dehors. Pour les ateliers, une salle et un écran suffisent.</p></details><details><summary>Et si personne n&#x27;est sportif dans le groupe ?</summary><p>C&#x27;est parfait. Les exercices s&#x27;adaptent à tous les niveaux : l&#x27;idée est de bouger et de s&#x27;amuser, pas de performer.</p></details><details><summary>Combien de personnes ?</summary><p>À compléter : nombre de participants minimum et maximum.</p></details><details><summary>Combien ça coûte ?</summary><p>Chaque intervention est sur mesure. Écris-moi et je t&#x27;envoie une proposition.</p></details></div></div></section>
+<section style="background:#fff"><div class="wrap x-faq"><div><div class="eyebrow">FAQ</div><h2>Tes <em>questions</em></h2><p class="muted">Une autre question ? <a class="x-link" href="mailto:mcerisel8@gmail.com">Écris-moi</a></p></div><div><details><summary>Faut-il du matériel ?</summary><p>Non. Les cours se font au poids du corps, dans une salle dégagée ou dehors. Pour les ateliers, une salle suffit.</p></details><details><summary>Et si personne n&#x27;est sportif dans le groupe ?</summary><p>C&#x27;est parfait. Les exercices s&#x27;adaptent à tous les niveaux : l&#x27;idée est de bouger et de s&#x27;amuser, pas de performer.</p></details><details><summary>Combien de personnes ?</summary><p>À compléter : nombre de participants minimum et maximum.</p></details><details><summary>Combien ça coûte ?</summary><p>Chaque intervention est sur mesure. Écris-moi et je t&#x27;envoie une proposition.</p></details></div></div></section>
 
 <section class="contact" id="contact">
   <div class="wrap">
