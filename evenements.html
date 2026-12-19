@@ -284,6 +284,11 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-pill i{width:10px;height:10px;border-radius:50%;background:var(--c1)}
 .x-date{display:inline-block;background:var(--c1);color:#fff;border-radius:10px;padding:7px 12px 6px;font:400 17px/1 "Bebas Neue",sans-serif;letter-spacing:.1em;transform:rotate(-2deg);margin-bottom:18px}
 .x-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn .wa{width:18px;height:18px;margin:0 -2px 0 0;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.x-by{margin:0 0 26px}
+.x-by img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.x-by img+img{margin-left:-12px}
+.x-org{display:block;font-weight:700;font-size:14px;color:var(--soft);margin:0 0 6px}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */
@@ -488,7 +493,8 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     <div class="eyebrow">Événements · Verdun</div>
     <h1>Bouger, rire,<br><em>se rencontrer.</em></h1>
     <p class="x-lead">Des activités, des ateliers, des cafés et parfois quelques jours loin de la ville. Entre filles, à Verdun et autour. Moins de scroll, plus de réel.</p>
-    <div class="x-row"><a class="btn coral arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1">Rejoindre les filles</a><a class="btn" href="#prochain">Le prochain événement</a></div>
+    <span class="x-pill x-by"><img src="marine.jpg" alt=""><img src="marie.jpg" alt="">Une communauté lancée par Marine et Marie</span>
+    <div class="x-row"><a class="btn coral arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9.5c0 2.8 2.2 5 5 5l1-1.5-2-1-1 .8a3.5 3.5 0 0 1-1.8-1.8l.8-1-1-2Z"/></svg>Rejoindre le groupe WhatsApp</a><a class="btn" href="#prochain">Le prochain événement</a></div>
     <div class="x-strip">
       <figure><img src="hero.jpg" alt="Deux femmes se tapent dans la main dans un parc"><figcaption style="--r:-3deg">Bouger</figcaption></figure>
       <figure><img src="oser.jpg" style="object-position:40% 50%" alt="Deux femmes assises face à face, yeux fermés, la main sur le cœur, dans une salle de yoga"><figcaption style="--r:2deg">Oser</figcaption></figure>
@@ -505,7 +511,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
       <div class="eyebrow">Notre intention, avec Marine</div>
       <p class="q">L'IA a créé ce site.<br><em>Elle ne créera pas tes souvenirs.</em></p>
       <p class="t">Dans une vie toujours plus active, plus ambitieuse, tournée vers la performance et à 100 à l'heure, on a envie d'amener plus de concret, plus de réel, plus de moments vécus et de pleine conscience. Ensemble, pour de vrai.</p>
-      <a class="btn coral arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1">Rejoindre les filles</a>
+      <a class="btn coral arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9.5c0 2.8 2.2 5 5 5l1-1.5-2-1-1 .8a3.5 3.5 0 0 1-1.8-1.8l.8-1-1-2Z"/></svg>Rejoindre le groupe WhatsApp</a>
     </div>
   </div>
 </section>
@@ -517,6 +523,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
       <div class="im"><img src="chalet-riviere.jpg" alt="Une femme en bonnet rose regarde une rivière bordée de montagnes et de forêts"></div>
       <div class="tx">
         <span class="x-date">19 au 21 mars 2027 · Estrie</span>
+        <span class="x-org">Organisé par Marine et Marie</span>
         <h2>Chalet d'hiver <em>entre filles</em></h2>
         <p>Trois jours pour souffler, bouger et rire ensemble. Mouvement et journaling avec Marie, yoga doux et Yoga Nidra avec Marine, spa, bons repas et feu de camp.</p>
         <ul class="x-prices"><li>En chambre partagée<b>549 $</b></li><li>En chambre solo<b>649 $</b></li><li>Places<b>9 max</b></li></ul>
@@ -534,7 +541,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
         <h2>Le café <em>du mois.</em></h2>
         <p class="x-lead">Chaque mois, on se retrouve autour d'un café. Pas de programme, pas de pression : juste le plaisir de se voir pour de vrai.</p>
         <p class="muted">On est souvent une dizaine, et il reste toujours une chaise pour toi. C'est la porte d'entrée idéale si tu ne connais encore personne.</p>
-        <a class="btn dark arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1">Je viens au prochain</a>
+        <a class="btn dark arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9.5c0 2.8 2.2 5 5 5l1-1.5-2-1-1 .8a3.5 3.5 0 0 1-1.8-1.8l.8-1-1-2Z"/></svg>Je viens au prochain</a>
       </div>
       <div class="x-ph">
         <span class="x-tag" style="background:var(--c1);--r:-4deg;left:-14px;top:30px">Une fois par mois</span>
@@ -554,14 +561,14 @@ h2{font-size:clamp(32px,3.8vw,48px)}
   <div class="wrap">
     <div class="x-split rev">
       <div>
-        <div class="eyebrow">Groupe WhatsApp</div>
+        <div class="eyebrow">Notre groupe WhatsApp</div>
         <p class="x-stat">120+</p>
         <h2>Les filles de Verdun, <em>en mouvement.</em></h2>
-        <p class="muted">Le bien-être, ça se vit à plusieurs. Dans le groupe, on se donne rendez-vous près de chez nous pour bouger, apprendre, rire ou juste passer un bon moment.</p>
+        <p class="muted">On a créé ce groupe, Marine et moi, avec une envie simple : rencontrer les filles du quartier pour de vrai. Aujourd'hui, vous êtes plus de 120 à vous donner rendez-vous près de chez nous pour bouger, apprendre, rire ou juste passer un bon moment.</p>
         <ul class="x-chk"><li>Les dates sortent là en premier</li><li>Des activités proposées par toutes</li><li>Des moments chill, tout simplement</li></ul>
-        <a class="btn coral arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1">Rejoindre le groupe</a>
+        <a class="btn coral arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9.5c0 2.8 2.2 5 5 5l1-1.5-2-1-1 .8a3.5 3.5 0 0 1-1.8-1.8l.8-1-1-2Z"/></svg>Rejoindre le groupe WhatsApp</a>
       </div>
-      <div class="x-ph"><img src="ev-duo.jpg" alt="Deux amies assises dans l'herbe, souriantes"></div>
+      <div class="x-ph"><span class="x-tag" style="background:var(--c1);--r:-4deg;left:-14px;top:30px">Marine &amp; Marie, à l'origine du groupe</span><img src="ev-duo.jpg" alt="Marine et Marie assises dans l'herbe, souriantes"></div>
     </div>
   </div>
 </section>
@@ -575,7 +582,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
         <h2>Une appli pour que tout soit <em>vraiment facile.</em></h2>
         <p>Toutes les activités au même endroit, l'inscription en un clic, et les filles du quartier à portée de main. L'idée : passer moins de temps sur ton téléphone, et plus de temps à vivre de vrais moments.</p>
         <p><b>Les membres du groupe WhatsApp la testeront en premier.</b></p>
-        <a class="btn arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1">Je veux la tester</a>
+        <a class="btn arr" href="https://chat.whatsapp.com/Ho950kFPuRv9hQopv6hGk1"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9.5c0 2.8 2.2 5 5 5l1-1.5-2-1-1 .8a3.5 3.5 0 0 1-1.8-1.8l.8-1-1-2Z"/></svg>Je veux la tester</a>
       </div>
       <div class="phone" aria-hidden="true"><div class="scr">
         <div class="hd">Cette semaine</div>
