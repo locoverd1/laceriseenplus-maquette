@@ -289,6 +289,25 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-by img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:2px solid #fff}
 .x-by img+img{margin-left:-12px}
 .x-org{display:block;font-weight:700;font-size:14px;color:var(--soft);margin:0 0 6px}
+.x-offer2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.x-offer2 .col{border-radius:30px;padding:30px 30px 14px}
+.x-offer2 .c-marine{background:var(--c2);transform:rotate(-.6deg)}
+.x-offer2 .c-marie{background:#fde3dd;transform:rotate(.6deg)}
+.x-offer2 .who{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.x-offer2 .who img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff}
+.x-offer2 .who b{display:block;font:800 26px/1.1 "Playfair Display",serif}
+.x-offer2 .who span{font:400 17px/1 "Bebas Neue",sans-serif;letter-spacing:.1em;color:var(--c1)}
+.x-offer2 .ac{background:#fff;border-radius:20px;padding:20px 22px;margin-bottom:14px}
+.x-offer2 .ac b{font:800 21px/1.2 "Playfair Display",serif}
+.x-offer2 .ac p{margin:6px 0 10px;font-size:15px;color:var(--soft)}
+.x-offer2 .ac .gain{display:inline-block;font-weight:700;font-size:14px;background:var(--c4);border-radius:8px;padding:6px 10px}
+.x-together{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:56px}
+.x-together .tg{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.x-together .tg span{border:1.5px solid var(--c1);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
+.x-together .tp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.x-together .tp img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px}
+.x-together .tp img+img{transform:translateY(24px)}
+@media(max-width:860px){.x-offer2,.x-together{grid-template-columns:1fr}.x-offer2 .col{transform:none}}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */

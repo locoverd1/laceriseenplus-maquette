@@ -289,6 +289,25 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-by img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:2px solid #fff}
 .x-by img+img{margin-left:-12px}
 .x-org{display:block;font-weight:700;font-size:14px;color:var(--soft);margin:0 0 6px}
+.x-offer2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.x-offer2 .col{border-radius:30px;padding:30px 30px 14px}
+.x-offer2 .c-marine{background:var(--c2);transform:rotate(-.6deg)}
+.x-offer2 .c-marie{background:#fde3dd;transform:rotate(.6deg)}
+.x-offer2 .who{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.x-offer2 .who img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff}
+.x-offer2 .who b{display:block;font:800 26px/1.1 "Playfair Display",serif}
+.x-offer2 .who span{font:400 17px/1 "Bebas Neue",sans-serif;letter-spacing:.1em;color:var(--c1)}
+.x-offer2 .ac{background:#fff;border-radius:20px;padding:20px 22px;margin-bottom:14px}
+.x-offer2 .ac b{font:800 21px/1.2 "Playfair Display",serif}
+.x-offer2 .ac p{margin:6px 0 10px;font-size:15px;color:var(--soft)}
+.x-offer2 .ac .gain{display:inline-block;font-weight:700;font-size:14px;background:var(--c4);border-radius:8px;padding:6px 10px}
+.x-together{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:56px}
+.x-together .tg{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.x-together .tg span{border:1.5px solid var(--c1);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
+.x-together .tp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.x-together .tp img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px}
+.x-together .tp img+img{transform:translateY(24px)}
+@media(max-width:860px){.x-offer2,.x-together{grid-template-columns:1fr}.x-offer2 .col{transform:none}}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */
@@ -531,21 +550,26 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 </section>
 
 <section style="background:#fff;padding-top:0">
-  <div class="wrap x-split">
-    <div>
-      <div class="eyebrow">Au programme</div>
-      <h2>Les temps <em>forts</em></h2>
-      <ol class="x-num">
-        <li>Un cercle de partage le vendredi soir</li>
-        <li>Du yoga doux et du Yoga Nidra, avec Marine</li>
-        <li>Du mouvement et du journaling, avec Marie</li>
-        <li>Le spa, chaud bouillant</li>
-        <li>Des repas végétariens prêts pour toi</li>
-        <li>Le feu et les guimauves le soir</li>
-        <li>Le téléphone qui dort dans une boîte jusqu'au dimanche</li>
-      </ol>
+  <div class="wrap">
+    <div style="text-align:center;max-width:720px;margin:0 auto 44px">
+      <div class="eyebrow">Ce qu'on te propose</div>
+      <h2>Ce que tu vas <em>vivre.</em></h2>
+      <p class="muted">Des moments pour te poser avec Marine, des moments pour bouger avec Marie. Et entre les deux, tout le temps de souffler.</p>
     </div>
-    <div class="x-pics"><img src="ev-snacks.jpg" style="object-position:50% 40%" alt="Une table de collations maison : houmous, crudités, bouchées tomate cerise, mini-burgers"><img src="ev-spa.jpg" alt="Le spa du chalet, entouré d'une palissade en bois"></div>
+    <div class="x-offer2">
+      <div class="col c-marine">
+        <div class="who"><img src="marine.jpg" alt=""><div><b>Avec Marine</b><span>Se poser</span></div></div>
+        <div class="ac"><b>Yoga doux</b><p>Des postures simples et lentes, accessibles même si tu n'as jamais fait de yoga.</p><span class="gain">Un corps délié, une respiration plus calme.</span></div><div class="ac"><b>Yoga Nidra</b><p>Une relaxation guidée, allongée sous une couverture, les yeux fermés. Tu n'as rien à faire, juste à écouter.</p><span class="gain">Un repos très profond, pour relâcher la fatigue accumulée.</span></div><div class="ac"><b>Marche lente consciente</b><p>Dehors, au rythme de la forêt, en portant attention à chaque pas et à ce qui t'entoure.</p><span class="gain">Sortir de ta tête et revenir dans l'instant présent.</span></div>
+      </div>
+      <div class="col c-marie">
+        <div class="who"><img src="marie.jpg" alt=""><div><b>Avec Marie</b><span>Bouger</span></div></div>
+        <div class="ac"><b>Le plaisir de bouger</b><p>Jeux, danse, cardio et mouvements au sol, en duo et en groupe. Tout s'adapte à ton niveau.</p><span class="gain">De l'énergie, des fous rires, et l'envie de continuer en rentrant.</span></div><div class="ac"><b>Atelier journaling</b><p>Quelques questions simples pour poser sur papier ta gratitude, tes émotions et tes envies.</p><span class="gain">Des idées plus claires, et une intention concrète à ramener chez toi.</span></div><div class="ac"><b>Réveil sportif</b><p>Le dimanche matin, une séance courte et joyeuse pour bien démarrer la journée.</p><span class="gain">Un vrai coup de boost avant le grand brunch.</span></div>
+      </div>
+    </div>
+    <div class="x-together">
+      <div><div class="eyebrow">Et tous ensemble</div><div class="tg"><span>Cercles d'ouverture et de clôture</span><span>Téléphones dans une boîte jusqu'au dimanche</span><span>Spa chaud bouillant</span><span>Feu de camp et guimauves</span><span>Repas végétariens maison</span></div></div>
+      <div class="tp"><img src="ev-snacks.jpg" style="object-position:50% 40%" alt="Une table de collations maison : houmous, crudités, bouchées tomate cerise, mini-burgers"><img src="ev-spa.jpg" alt="Le spa du chalet, entouré d'une palissade en bois"></div>
+    </div>
   </div>
 </section>
 
@@ -559,7 +583,6 @@ h2{font-size:clamp(32px,3.8vw,48px)}
           <h3>Marine</h3>
           <span class="rl" style="background:var(--c2)">Prof de yoga &amp; yogathérapeute</span>
           <p>Installée à Verdun depuis 5 ans, Marine enseigne le yoga en entreprise, en studio et dans des cours communautaires. Elle aime les pratiques très douces, accessibles à toutes.</p>
-          <p>Au chalet, elle te propose du yoga doux, du Yoga Nidra (une relaxation guidée allongée) et de la marche lente consciente.</p>
           <ul class="x-chk"><li>Prof de yoga certifiée, 500 h</li><li>Yogathérapie, 250 h</li></ul>
         </div>
         <div class="x-ph"><img src="marine.jpg" alt="Marine en méditation dans un parc"></div>
@@ -569,7 +592,6 @@ h2{font-size:clamp(32px,3.8vw,48px)}
           <h3>Marie</h3>
           <span class="rl" style="background:var(--c1);color:#fff">Coach sportive &amp; naturopathe</span>
           <p>Globe-trotteuse, Marie a vécu en Australie et en Nouvelle-Zélande avant de poser ses valises à Montréal. Elle accompagne les femmes à remettre du mouvement dans leur vie, avec le sport, les habitudes et l'alimentation.</p>
-          <p>Au chalet, elle te fait bouger pour le plaisir : jeux, danse, cardio et mouvements au sol, en duo et en groupe. Et des moments de journaling pour noter ce qui te fait du bien.</p>
           <ul class="x-chk"><li>Personal Trainer, diplômée Ataraxia</li><li>Naturopathe, Spirivie 200 h</li><li>Formée au massage thaï</li></ul>
         </div>
         <div class="x-ph"><img src="marie.jpg" alt="Marie, souriante, fait un biceps dans un parc"></div>
