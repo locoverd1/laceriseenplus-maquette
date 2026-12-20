@@ -310,6 +310,11 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-together .tp img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px}
 .x-together .tp img+img{transform:translateY(24px)}
 @media(max-width:860px){.x-offer2,.x-together{grid-template-columns:1fr}.x-offer2 .col{transform:none}}
+.x-off{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.x-off .tg{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.x-off .tg span{background:var(--c4);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
+.x-off .note{font-size:13px;color:var(--soft);margin-top:12px}
+@media(max-width:860px){.x-off{grid-template-columns:1fr;gap:16px}}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */
@@ -546,6 +551,20 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 </section>
 
 <section style="background:#fff;padding-top:0">
+  <div class="wrap x-off">
+    <div>
+      <div class="eyebrow">Déconnexion</div>
+      <h2>Le calme, le silence, <em>la nature.</em></h2>
+    </div>
+    <div>
+      <p class="muted">Le vendredi soir, les téléphones vont dans une boîte jusqu'au dimanche. Pas pour te priver, mais pour te laisser profiter pour de vrai : la forêt autour, le silence du matin, le feu qui crépite et les conversations qui prennent leur temps. Pas de notifications, pas d'écran, rien à suivre.</p>
+      <div class="tg"><span>Zéro écran pendant 2 jours</span><span>Le silence de la forêt</span><span>De vraies conversations</span></div>
+      <p class="note">Et si tu en as besoin, ton téléphone reste bien sûr accessible.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;padding-top:0">
   <div class="wrap">
     <div class="x-gal"><figure class="g1"><img src="ev-chalet.jpg" alt="Le chalet, une grande maison grise avec des galeries, entourée de forêt"></figure><figure><img src="ch-salon.jpg" alt="Le salon lumineux avec un grand canapé"></figure><figure><img src="ch-galerie.jpg" alt="La galerie couverte avec vue sur la forêt"></figure><figure class="g4"><img src="ch-terrasse.jpg" alt="La terrasse avec un salon extérieur, entourée de pelouse et de forêt"></figure></div>
   </div>
@@ -569,7 +588,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
       </div>
     </div>
     <div class="x-together">
-      <div><div class="eyebrow">Et tous ensemble</div><div class="tg"><span>Cercles d'ouverture et de clôture</span><span>Téléphones dans une boîte jusqu'au dimanche</span><span>Spa chaud bouillant</span><span>Feu de camp et guimauves</span><span>Soirée jeux de société</span><span>Karaoké en ville, pour celles que ça tente</span><span>Repas végétariens maison</span></div></div>
+      <div><div class="eyebrow">Et tous ensemble</div><div class="tg"><span>Cercles d'ouverture et de clôture</span><span>Spa chaud bouillant</span><span>Feu de camp et guimauves</span><span>Soirée jeux de société</span><span>Karaoké en ville, pour celles que ça tente</span><span>Repas végétariens maison</span></div></div>
       <div class="tp"><img src="ch-jeux.jpg" alt="Des pions de jeu de société colorés sur un plateau"><img src="ev-spa.jpg" alt="Le spa du chalet, entouré d'une palissade en bois"></div>
     </div>
   </div>
