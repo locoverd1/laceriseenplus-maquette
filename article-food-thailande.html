@@ -343,6 +343,19 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-trip small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--c1)}
 .x-trip li b{display:block;font-size:16px;margin:2px 0}
 .x-trip li span{font-size:14px;color:var(--soft)}
+.x-book .x-pc{padding:24px 24px}
+.x-book .x-pc .p{font-size:40px;margin:10px 0 8px}
+.x-book .x-pc p{margin:0 0 16px}
+.x-book .x-trip{padding:21px 22px}
+.x-book .x-trip .hd{padding-bottom:18px}
+.x-book .x-trip ol{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.x-book .x-trip ol::before{display:none}
+@media(min-width:961px){#reserver .x-book{align-items:stretch}#reserver .x-book>div:last-child{display:flex;flex-direction:column}.x-book .x-trip{flex:1;display:flex;flex-direction:column;justify-content:center}}
+.x-book .x-trip li b{font-size:15px}
+.x-book .x-trip li span{font-size:13px}
+.x-book .x-trip li{padding-bottom:0;grid-template-columns:14px 1fr;gap:10px}
+.x-book .x-trip li span{white-space:nowrap}
+@media(max-width:600px){.x-book .x-trip ol{grid-template-columns:1fr}.x-book .x-trip ol::before{display:none}}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */

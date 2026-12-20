@@ -343,6 +343,19 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-trip small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--c1)}
 .x-trip li b{display:block;font-size:16px;margin:2px 0}
 .x-trip li span{font-size:14px;color:var(--soft)}
+.x-book .x-pc{padding:24px 24px}
+.x-book .x-pc .p{font-size:40px;margin:10px 0 8px}
+.x-book .x-pc p{margin:0 0 16px}
+.x-book .x-trip{padding:21px 22px}
+.x-book .x-trip .hd{padding-bottom:18px}
+.x-book .x-trip ol{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.x-book .x-trip ol::before{display:none}
+@media(min-width:961px){#reserver .x-book{align-items:stretch}#reserver .x-book>div:last-child{display:flex;flex-direction:column}.x-book .x-trip{flex:1;display:flex;flex-direction:column;justify-content:center}}
+.x-book .x-trip li b{font-size:15px}
+.x-book .x-trip li span{font-size:13px}
+.x-book .x-trip li{padding-bottom:0;grid-template-columns:14px 1fr;gap:10px}
+.x-book .x-trip li span{white-space:nowrap}
+@media(max-width:600px){.x-book .x-trip ol{grid-template-columns:1fr}.x-book .x-trip ol::before{display:none}}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */
@@ -611,7 +624,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 
 <section style="background:#fff;padding-top:0">
   <div class="wrap">
-    <div class="x-gal"><figure class="g1"><img src="ch-x1.jpg" alt="Un chalet en bois baigné par la lumière dorée du soir, entre les grands arbres"></figure><figure><img src="ch-x2.jpg" alt="Un salon en bois avec un poêle allumé et des bougies"></figure><figure><img src="ch-x3.jpg" alt="Un grand salon chaleureux aux murs de bois, avec un canapé et un plaid"></figure><figure class="g4"><img src="ch-x4.jpg" alt="Un feu qui crépite dans une cheminée en pierre, près d'un fauteuil en cuir"></figure></div>
+    <div class="x-gal"><figure class="g1"><img src="ch-feu.jpg" alt="Des chaises autour du foyer extérieur, devant la forêt"></figure><figure><img src="ch-salon.jpg" alt="Le salon lumineux avec un grand canapé"></figure><figure><img src="ch-galerie.jpg" alt="La galerie couverte avec vue sur la forêt"></figure><figure class="g4"><img src="ch-terrasse.jpg" alt="La terrasse avec un salon extérieur, entourée de pelouse et de forêt"></figure></div>
   </div>
 </section>
 
@@ -634,7 +647,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     </div>
     <div class="x-together">
       <div><div class="eyebrow">Et tous ensemble</div><ul class="x-icl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Un cercle de partage le vendredi soir, et un autre pour clore</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>Le spa, chaud bouillant</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>Des repas simples et bons, déjà prévus pour toi</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>L'après-midi en temps libre, pour te reconnecter</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>Le feu de camp et les guimauves le soir</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/><circle cx="15.5" cy="8.5" r="1"/><circle cx="8.5" cy="15.5" r="1"/></svg>Une soirée jeux de société</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 7.6-6 8.2a1 1 0 0 0 .1 1.3l.8.8a1 1 0 0 0 1.3.1L15.1 12"/><path d="M16.5 21.2c-1-.7-2.1-1.2-3.5-1.2-2.1 0-3.9 2.4-6 2-2.1-.4-2.8-3.4-1.5-4.5"/><circle cx="16" cy="7" r="5"/></svg>Un karaoké, pour celles que ça tente</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M3 3l18 18"/></svg>Le téléphone qui dort dans une boîte jusqu'au dimanche</li></ul></div>
-      <div class="tp"><img src="ev-snacks.jpg" style="object-position:50% 40%" alt="Une table de collations maison : houmous, crudités, bouchées tomate cerise, mini-burgers"><img src="ch-spa2.jpg" alt="Une femme assise au bord d'un bain nordique en bois, sous une galerie éclairée de guirlandes"></div>
+      <div class="tp"><img src="ev-snacks.jpg" style="object-position:50% 40%" alt="Une table de collations maison : houmous, crudités, bouchées tomate cerise, mini-burgers"><img src="ev-spa.jpg" alt="Le spa du chalet, entouré d'une palissade en bois"></div>
     </div>
   </div>
 </section>
@@ -686,7 +699,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
     </div>
     <div>
       <div class="x-cards">
-        <div class="x-pc t1"><h3>Chambre partagée</h3><div class="p">349 $</div><p>Un lit pour toi, dans une chambre partagée avec une autre participante.</p><a class="btn arr" href="mailto:mcerisel8@gmail.com?subject=Chalet%20d%27hiver%20entre%20filles%20-%20chambre%20partag%C3%A9e">Je réserve</a></div>
+        <div class="x-pc t1"><h3>Chambre partagée</h3><div class="p">349 $</div><p>Un lit pour toi, dans une chambre à deux.</p><a class="btn arr" href="mailto:mcerisel8@gmail.com?subject=Chalet%20d%27hiver%20entre%20filles%20-%20chambre%20partag%C3%A9e">Je réserve</a></div>
         <div class="x-pc t3"><h3>Chambre solo</h3><div class="p">429 $</div><p>Ta chambre à toi, pour te retirer quand tu en as envie.</p><a class="btn dark arr" href="mailto:mcerisel8@gmail.com?subject=Chalet%20d%27hiver%20entre%20filles%20-%20chambre%20solo">Je réserve</a></div>
       </div>
       <div class="x-trip">
