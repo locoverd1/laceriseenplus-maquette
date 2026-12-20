@@ -323,6 +323,11 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-icl li{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid rgba(38,34,31,.12);font-size:15.5px}
 .x-icl li:first-child{border-top:1px solid rgba(38,34,31,.12)}
 .x-icl svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--c1);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.x-com{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.x-com figure{margin:0;position:relative;transform:rotate(var(--r))}
+.x-com img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;display:block}
+.x-com figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:10px;padding:6px 12px;font-weight:700;font-size:14px}
+@media(max-width:860px){.x-com{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */
@@ -558,9 +563,9 @@ h2{font-size:clamp(32px,3.8vw,48px)}
       <div class="tx">
         <span class="x-date">19 au 21 mars 2027 · Estrie</span>
         <span class="x-org">Organisé par Marine et Marie</span>
-        <h2>Chalet d'hiver <em>entre filles</em></h2>
+        <h2>Retraite bien-être <em>entre filles</em></h2>
         <p>Trois jours pour souffler, bouger et rire ensemble. Mouvement et journaling avec Marie, yoga doux et Yoga Nidra avec Marine, spa, bons repas et feu de camp.</p>
-        <ul class="x-prices"><li>En chambre partagée<b>549 $</b></li><li>En chambre solo<b>649 $</b></li><li>Places<b>9 max</b></li></ul>
+        <ul class="x-prices"><li>Durée<b>3 jours, 2 nuits</b></li><li>Avec<b>Marine et Marie</b></li><li>Places<b>9 max</b></li></ul>
         <a class="btn dark arr" href="chalet.html">Découvre l'aventure</a>
       </div>
     </div>
@@ -623,7 +628,7 @@ h2{font-size:clamp(32px,3.8vw,48px)}
         <div class="ev"><div><b>Course au canal</b>Mardi · 18 h</div><i>Je viens</i></div>
         <div class="ev"><div><b>Atelier journaling</b>Jeudi · 19 h</div><i>Je viens</i></div>
         <div class="ev"><div><b>Le café du mois</b>Samedi · 10 h</div><i>Je viens</i></div>
-        <div class="ev"><div><b>Chalet d'hiver</b>19 au 21 mars</div><i>Je viens</i></div>
+        <div class="ev"><div><b>Retraite au chalet</b>19 au 21 mars</div><i>Je viens</i></div>
       </div></div>
     </div>
     <p class="note" style="margin-top:12px">Exemples d'activités pour la maquette.</p>
