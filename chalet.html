@@ -328,6 +328,21 @@ h2{font-size:clamp(32px,3.8vw,48px)}
 .x-com img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;display:block}
 .x-com figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:10px;padding:6px 12px;font-weight:700;font-size:14px}
 @media(max-width:860px){.x-com{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.x-inc{font:600 15px/1 "Open Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:26px 0 10px}
+.x-trip{background:#fff;border-radius:24px;padding:24px 26px;margin-top:20px}
+.x-trip .hd{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;padding-bottom:16px;border-bottom:1px solid rgba(38,34,31,.12)}
+.x-trip .hd svg{grid-row:span 2;width:34px;height:34px;padding:7px;border-radius:50%;background:var(--c4);fill:none;stroke:var(--c1);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.x-trip .hd b{font-size:16px}
+.x-trip .hd span{font-size:13px;color:var(--soft)}
+.x-trip ol{list-style:none;margin:18px 0 0;padding:0;position:relative}
+.x-trip ol::before{content:"";position:absolute;left:6px;top:10px;bottom:44px;border-left:2px dashed rgba(236,111,122,.45)}
+.x-trip li{display:grid;grid-template-columns:14px 1fr;gap:16px;padding-bottom:16px;position:relative}
+.x-trip li:last-child{padding-bottom:0}
+.x-trip li i{width:14px;height:14px;border-radius:50%;background:var(--c1);margin-top:4px;box-shadow:0 0 0 4px #fde3dd}
+.x-trip li:last-child i{background:#fff;border:2px solid var(--c1)}
+.x-trip small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--c1)}
+.x-trip li b{display:block;font-size:16px;margin:2px 0}
+.x-trip li span{font-size:14px;color:var(--soft)}
 .x-link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--c1);padding-bottom:2px}
 .x-link::after{content:" →"}
 /* hero événements */
@@ -666,16 +681,20 @@ h2{font-size:clamp(32px,3.8vw,48px)}
       <div class="eyebrow">Réserver</div>
       <h2>Ta place <em>à la retraite</em></h2>
       <p class="muted">Deux nuits au chalet, tous les repas végétariens maison et toutes les activités guidées par Marine et Marie. Seulement 9 places, pour un accompagnement vraiment attentif à chacune.</p>
-      <ul class="x-icl" style="margin-top:20px"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>L'accompagnement de deux pros : yoga, coaching sportif, naturopathie</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>2 nuits au chalet</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Tous les repas, végétariens et maison</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Toutes les activités et ateliers</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>Le spa, à volonté</li></ul>
+      <h3 class="x-inc">Ce qui est inclus</h3>
+      <ul class="x-icl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>L'accompagnement de deux pros : yoga, coaching sportif, naturopathie</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>2 nuits au chalet</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Tous les repas, végétariens et maison</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Toutes les activités et ateliers</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>Le spa, à volonté</li></ul>
     </div>
     <div>
       <div class="x-cards">
         <div class="x-pc t1"><h3>Chambre partagée</h3><div class="p">549 $</div><p>Un lit pour toi, dans une chambre partagée avec une autre participante.</p><a class="btn arr" href="mailto:mcerisel8@gmail.com?subject=Chalet%20d%27hiver%20entre%20filles%20-%20chambre%20partag%C3%A9e">Je réserve</a></div>
         <div class="x-pc t3"><h3>Chambre solo</h3><div class="p">649 $</div><p>Ta chambre à toi, pour te retirer quand tu en as envie.</p><a class="btn dark arr" href="mailto:mcerisel8@gmail.com?subject=Chalet%20d%27hiver%20entre%20filles%20-%20chambre%20solo">Je réserve</a></div>
       </div>
-      <div class="x-info">
-        <div><b>Départ</b><p>Vendredi vers 17 h, stationnement Arthur-Therrien à Verdun, en covoiturage.</p></div>
-        <div><b>Retour</b><p>Dimanche vers 15 h 15, à Verdun.</p></div>
+      <div class="x-trip">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg><b>Le trajet</b><span>En covoiturage, organisé entre participantes</span></div>
+        <ol>
+          <li><i></i><div><small>Départ</small><b>Vendredi 19 mars, vers 17 h</b><span>Stationnement Arthur-Therrien, Verdun</span></div></li>
+          <li><i></i><div><small>Retour</small><b>Dimanche 21 mars, vers 15 h 15</b><span>Même endroit, à Verdun</span></div></li>
+        </ol>
       </div>
     </div>
   </div>
